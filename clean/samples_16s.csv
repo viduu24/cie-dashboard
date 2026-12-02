@@ -1,0 +1,201 @@
+sample_id,barcodesequence,linkerprimersequence,reverseprimer,breed,name,dog,collection_date,visit,time_point,blocking_primer,sex,neutering_status,age_months,tissue,sample_type,type_ce,stage,pre_post_tx,well_plate_number,sample_class,link_to_metabolomics,in_asv_table,read_depth
+11,TAGATCGCTAAGGCGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Kelpie Cross,Abby,18,2020-05-06,1,1,Yes,Female,Entire,19,Faeces,Faeces,FRE,Active,Pre_treatment,1,faeces,True,True,38076
+12,TAGATCGCCGTACTAG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Kelpie Cross,Abby,18,2020-07-15,2,2,Yes,Female,Entire,19,Faeces,Faeces,FRE,Remission,Post_treatment,1,faeces,True,True,30708
+36,TAGATCGCAGGCAGAA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Arlo,8,2019-08-26,1,1,Yes,Male,Entire,72,Faeces,Faeces,FMT,Active,Pre_treatment,1,faeces,True,True,13285
+37,TAGATCGCTCCTGAGC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Arlo,8,2019-09-10,2,2,Yes,Male,Entire,72,Faeces,Faeces,FMT,Active,nan,1,faeces,True,True,34611
+38,TAGATCGCGGACTCCT,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Arlo,8,2019-10-24,4,3,Yes,Male,Entire,72,Faeces,Faeces,FMT,Active,nan,1,faeces,True,True,39158
+39,TAGATCGCTAGGCATG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Arlo,8,2019-11-07,5,4,Yes,Male,Entire,72,Faeces,Faeces,FMT,Active,nan,1,faeces,True,True,31001
+40,TAGATCGCCTCTCTAC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Arlo,8,2019-12-10,6,5,Yes,Male,Entire,72,Faeces,Faeces,FMT,Remission,Post_treatment,1,faeces,True,True,28176
+55,TAGATCGCCAGAGAGG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Staffordshire Bullterrier,Aston,10,2019-09-16,1,1,Yes,Male,Neutered,12,Faeces,Faeces,FMT,Active,Pre_treatment,1,faeces,True,True,35630
+56,TAGATCGCGCTACGCT,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Staffordshire Bullterrier,Aston,10,2019-10-08,2,2,Yes,Male,Neutered,12,Faeces,Faeces,FMT,Active,nan,1,faeces,True,True,26573
+57,TAGATCGCCGAGGCTG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Staffordshire Bullterrier,Aston,10,2019-10-24,3,3,Yes,Male,Neutered,12,Faeces,Faeces,FMT,Active,nan,1,faeces,True,True,23412
+58,TAGATCGCAAGAGGCA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Staffordshire Bullterrier,Aston,10,2019-11-26,4,4,Yes,Male,Neutered,12,Faeces,Faeces,FMT,Active,nan,1,faeces,True,True,29507
+59,TAGATCGCGTAGAGGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Staffordshire Bullterrier,Aston,10,2020-02-13,5,5,Yes,Male,Neutered,12,Faeces,Faeces,FMT,Remission,Post_treatment,1,faeces,True,True,33273
+74,TATCCTCTTAAGGCGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Athena,1,2019-02-06,1,1,Yes,Female,Spayed,33,Faeces,Faeces,IRE,Active,Pre_treatment,1,faeces,True,True,33566
+75,TATCCTCTCGTACTAG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Athena,1,2019-02-19,2,2,Yes,Female,Spayed,33,Faeces,Faeces,IRE,Active,nan,1,faeces,True,True,28740
+76,TATCCTCTAGGCAGAA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Athena,1,2019-02-28,3,3,Yes,Female,Spayed,33,Faeces,Faeces,IRE,Active,nan,1,faeces,True,True,36443
+77,TATCCTCTTCCTGAGC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Athena,1,2019-04-04,5,4,Yes,Female,Spayed,33,Faeces,Faeces,IRE,Active,nan,1,faeces,True,True,44736
+78,TATCCTCTGGACTCCT,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Athena,1,2019-04-17,6,5,Yes,Female,Spayed,33,Faeces,Faeces,IRE,Active,nan,1,faeces,True,True,38607
+79,TATCCTCTTAGGCATG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Athena,1,2019-04-30,7,6,Yes,Female,Spayed,33,Faeces,Faeces,IRE,Active,nan,1,faeces,True,True,40238
+80,TATCCTCTCTCTCTAC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Athena,1,2019-05-28,8,7,Yes,Female,Spayed,33,Faeces,Faeces,IRE,Remission,Post_treatment,1,faeces,True,True,36840
+1,TATCCTCTCAGAGAGG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Brooklyn,2,2019-03-05,1,1,Yes,Male,Neutered,32,Faeces,Faeces,FRE,Active,Pre_treatment,1,faeces,True,True,28103
+2,TATCCTCTGCTACGCT,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Brooklyn,2,2019-03-25,2,2,Yes,Male,Neutered,32,Faeces,Faeces,FRE,Active,nan,1,faeces,True,True,24852
+3,TATCCTCTCGAGGCTG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Brooklyn,2,2019-04-17,3,3,Yes,Male,Neutered,32,Faeces,Faeces,FRE,Active,nan,1,faeces,True,True,19795
+4,TATCCTCTAAGAGGCA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Brooklyn,2,2019-06-03,4,4,Yes,Male,Neutered,32,Faeces,Faeces,FRE,Remission,Post_treatment,1,faeces,True,True,31448
+81,TATCCTCTGTAGAGGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,labrador Retriever,Quentin,,2020-04-28,,,Yes,Male,Neutered,60,Faeces_Donor Milda V4,Faeces_Donor,Donor,nan,nan,1,donor,False,True,34987
+18,GTAAGGAGTAAGGCGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Australian Terrier,Rafferty,6,2019-06-12,1,1,Yes,Male,Neutered,134,Faeces,Faeces,FMT,Active,Pre_treatment,1,faeces,True,True,31405
+19,GTAAGGAGCGTACTAG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Australian Terrier,Rafferty,6,2019-07-02,2,2,Yes,Male,Neutered,134,Faeces,Faeces,FMT,Active,nan,1,faeces,True,True,26622
+20,GTAAGGAGAGGCAGAA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Australian Terrier,Rafferty,6,2019-08-14,3,3,Yes,Male,Neutered,134,Faeces,Faeces,FMT,Active,nan,1,faeces,True,True,31775
+21,GTAAGGAGTCCTGAGC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Australian Terrier,Rafferty,6,2019-12-02,4,4,Yes,Male,Neutered,134,Faeces,Faeces,FMT,Active,nan,1,faeces,True,True,30680
+22,GTAAGGAGGGACTCCT,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Australian Terrier,Rafferty,6,2020-02-05,5,5,Yes,Male,Neutered,134,Faeces,Faeces,FMT,Remission,Post_treatment,1,faeces,True,True,35147
+63,GTAAGGAGTAGGCATG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Japanese Spitz,Shiro,5,2019-03-19,1,1,Yes,Male,Neutered,69,Faeces,Faeces,FMT,Active,Pre_treatment,1,faeces,True,True,35779
+64,GTAAGGAGCTCTCTAC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Japanese Spitz,Shiro,5,2019-04-04,2,2,Yes,Male,Neutered,69,Faeces,Faeces,FMT,Active,nan,1,faeces,True,True,29150
+65,GTAAGGAGCAGAGAGG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Japanese Spitz,Shiro,5,2019-05-10,3,3,Yes,Male,Neutered,69,Faeces,Faeces,FMT,Active,nan,1,faeces,True,True,28133
+66,GTAAGGAGGCTACGCT,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Japanese Spitz,Shiro,5,2019-07-11,4,4,Yes,Male,Neutered,69,Faeces,Faeces,FMT,Active,nan,1,faeces,True,True,21574
+67,GTAAGGAGCGAGGCTG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Japanese Spitz,Shiro,5,2019-08-21,5,5,Yes,Male,Neutered,69,Faeces,Faeces,FMT,Remission,Post_treatment,1,faeces,True,True,12123
+51,GTAAGGAGAAGAGGCA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Bearded Collie,Darcy P,21,2020-08-10,1,1,Yes,Male,Neutered,15,Faeces,Faeces,FRE,Active,Pre_treatment,1,faeces,True,True,29556
+52,GTAAGGAGGTAGAGGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Bearded Collie,Darcy P,21,2020-10-06,2,2,Yes,Male,Neutered,15,Faeces,Faeces,FRE,Remission,Post_treatment,1,faeces,True,True,27809
+72,AAGGAGTACTCTCTAC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Golden Retriever,Maple,16,2020-04-27,1,1,Yes,Female,Spayed,13,Faeces,Faeces,FRE,Active,Pre_treatment,1,faeces,True,True,37843
+73,AAGGAGTACAGAGAGG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Golden Retriever,Maple,16,2020-06-16,2,2,Yes,Female,Spayed,13,Faeces,Faeces,FRE,Remission,Post_treatment,1,faeces,True,True,29927
+7,AAGGAGTAGCTACGCT,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Beagle,Lilly,4,2019-03-14,1,1,Yes,Female,Spayed,67,Faeces,Faeces,FRE,Active,Pre_treatment,1,faeces,True,True,34221
+8,AAGGAGTACGAGGCTG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Beagle,Lilly,4,2019-04-04,2,2,Yes,Female,Spayed,67,Faeces,Faeces,FRE,Active,nan,1,faeces,True,True,32524
+9,AAGGAGTAAAGAGGCA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Beagle,Lilly,4,2019-05-09,3,3,Yes,Female,Spayed,67,Faeces,Faeces,FRE,Active,nan,1,faeces,True,True,32051
+10,AAGGAGTAGTAGAGGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Beagle,Lilly,4,2019-07-03,4,4,Yes,Female,Spayed,67,Faeces,Faeces,FRE,Remission,Post_treatment,1,faeces,True,True,28914
+11-NB,AAGGAGTAAGGCAGAA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Kelpie Cross,Abby,18,2020-05-06,1,1,No,Female,Entire,19,Faeces,Faeces,FRE,Active,Pre_treatment,1,faeces,False,True,37053
+82,CCGAAGTAATGCCTAA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Greyhound,Floyd,23,2020-09-08,1,1,Yes,Male,Neutered,76,Faeces,Faeces,FRE,Active,Pre_treatment,2,faeces,True,True,42501
+83,CCGAAGTAACGCTCGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Greyhound,Floyd,23,2020-11-16,2,2,Yes,Male,Neutered,76,Faeces,Faeces,FRE,Remission,Post_treatment,2,faeces,True,True,34931
+5,CCGAAGTAAGTCACTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Groodle,Frankie,24,2020-09-24,1,1,Yes,Female,Spayed,26,Faeces,Faeces,FRE,Active,Pre_treatment,2,faeces,True,True,39668
+6,CCGAAGTAATCCTGTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Groodle,Frankie,24,2020-11-16,2,2,Yes,Female,Spayed,26,Faeces,Faeces,FRE,Remission,Post_treatment,2,faeces,True,True,37666
+13,CCGAAGTACGCATACA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Hamish,19,2020-06-16,1,1,Yes,Male,Neutered,77,Faeces,Faeces,IRE,Active,Pre_treatment,2,faeces,True,True,25380
+14,CCGAAGTACTGGCATA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Hamish,19,2020-08-12,3,2,Yes,Male,Neutered,77,Faeces,Faeces,IRE,Active,nan,2,faeces,True,True,24135
+15,CCGAAGTAGATAGACA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Hamish,19,2020-09-21,4,3,Yes,Male,Neutered,77,Faeces,Faeces,IRE,Remission,Post_treatment,2,faeces,True,True,24514
+41,CCGAAGTAGCTAACGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Finnish Lapphund,Humphrey,20,2020-06-18,1,1,Yes,Male,Neutered,20,Faeces,Faeces,FRE,Active,Pre_treatment,2,faeces,True,True,29240
+42,CCGAAGTAGTGTTCTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Finnish Lapphund,Humphrey,20,2020-09-21,2,2,Yes,Male,Neutered,20,Faeces,Faeces,FRE,Remission,Post_treatment,2,faeces,True,True,31264
+33,CCGAAGTATCCGTCTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Airedale Terrrier,Jethro,17,2020-04-28,1,1,Yes,Male,Neutered,20,Faeces,Faeces,FRE,Active,Pre_treatment,2,faeces,True,True,27058
+34,CCGAAGTACCTAATCC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Airedale Terrrier,Jethro,17,2020-05-26,2,2,Yes,Male,Neutered,20,Faeces,Faeces,FRE,Active,nan,2,faeces,True,True,31519
+35,CCGAAGTAGACAGTGC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Airedale Terrrier,Jethro,17,2020-08-12,3,3,Yes,Male,Neutered,20,Faeces,Faeces,FRE,Remission,Post_treatment,2,faeces,True,True,33852
+16,GCGAGTAAATGCCTAA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Quentin,,2020-07-27,,,Yes,Male,Neutered,60,Faeces_Donor Hamish v2,Faeces_Donor,Donor,nan,nan,2,donor,False,True,29450
+17,GCGAGTAAACGCTCGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Vespa,,2020-08-12,,,Yes,Female,Spayed,,Faeces_donor Hamish v3,Faeces_Donor,Donor,nan,nan,2,donor,False,True,38136
+60,GCGAGTAAAGTCACTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,American Bulldog,Kayah,12,2019-11-11,1,1,Yes,Female,Spayed,127,Faeces,Faeces,FRE,Active,Pre_treatment,2,faeces,True,True,28533
+61,GCGAGTAAATCCTGTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,American Bulldog,Kayah,12,2019-12-05,2,2,Yes,Female,Spayed,127,Faeces,Faeces,FRE,Active,nan,2,faeces,True,True,31684
+62,GCGAGTAACGCATACA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,American Bulldog,Kayah,12,2020-01-24,3,3,Yes,Female,Spayed,127,Faeces,Faeces,FRE,Remission,Post_treatment,2,faeces,True,True,24019
+68,GCGAGTAACTGGCATA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Cavalier King Charles Spaniel,Milda,13,2019-12-16,1,1,Yes,Female,Spayed,50,Faeces,Faeces,FMT,Active,Pre_treatment,2,faeces,True,True,29201
+69,GCGAGTAAGATAGACA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Cavalier King Charles Spaniel,Milda,13,2020-01-29,2,2,Yes,Female,Spayed,50,Faeces,Faeces,FMT,Active,nan,2,faeces,True,True,31287
+70,GCGAGTAAGCTAACGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Cavalier King Charles Spaniel,Milda,13,2020-02-26,3,3,Yes,Female,Spayed,50,Faeces,Faeces,FMT,Active,nan,2,faeces,True,True,31949
+71,GCGAGTAAGTGTTCTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Cavalier King Charles Spaniel,Milda,13,2020-06-03,5,4,Yes,Female,Spayed,50,Faeces,Faeces,FMT,Remission,Post_treatment,2,faeces,True,True,32456
+23,GCGAGTAATCCGTCTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Nadja,9,2019-08-29,1,1,Yes,Female,Spayed,71,Faeces,Faeces,FRE,Active,Pre_treatment,2,faeces,True,True,28724
+24,GCGAGTAACCTAATCC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Nadja,9,2019-09-19,2,2,Yes,Female,Spayed,71,Faeces,Faeces,FRE,Active,nan,2,faeces,True,True,26054
+25,GCGAGTAAGACAGTGC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Nadja,9,2019-10-08,3,3,Yes,Female,Spayed,71,Faeces,Faeces,FRE,Remission,Post_treatment,2,faeces,True,True,28954
+26,TGGTGGTAATGCCTAA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Ollie,7,2019-07-24,1,1,Yes,Male,Neutered,33,Faeces,Faeces,FRE,Active,Pre_treatment,2,faeces,True,True,39998
+27,TGGTGGTAACGCTCGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Ollie,7,2019-08-15,2,2,Yes,Male,Neutered,33,Faeces,Faeces,FRE,Active,nan,2,faeces,True,True,26692
+28,TGGTGGTAAGTCACTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Ollie,7,2019-10-07,3,3,Yes,Male,Neutered,33,Faeces,Faeces,FRE,Remission,Post_treatment,2,faeces,True,True,36191
+43,TGGTGGTAATCCTGTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Rhodesian Ridgeback X,Patrick,11,2019-11-04,1,1,Yes,Male,Neutered,75,Faeces,Faeces,IRE,Active,Pre_treatment,2,faeces,True,True,41079
+44,TGGTGGTACGCATACA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Rhodesian Ridgeback X,Patrick,11,2020-02-05,2,2,Yes,Male,Neutered,75,Faeces,Faeces,IRE,Active,nan,2,faeces,True,True,27827
+45,TGGTGGTACTGGCATA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Rhodesian Ridgeback X,Patrick,11,2020-06-05,3,3,Yes,Male,Neutered,75,Faeces,Faeces,IRE,Active,nan,2,faeces,True,True,30929
+46,TGGTGGTAGATAGACA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Rhodesian Ridgeback X,Patrick,11,2020-06-29,4,4,Yes,Male,Neutered,75,Faeces,Faeces,IRE,Active,nan,2,faeces,True,True,32688
+53,TGGTGGTAGCTAACGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Tibetan Mastiff,Nanook,22,2020-08-12,1,1,Yes,Male,Neutered,49,Faeces,Faeces,FRE,Active,Pre_treatment,2,faeces,True,True,25598
+54,TGGTGGTAGTGTTCTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Tibetan Mastiff,Nanook,22,2020-09-29,2,2,Yes,Male,Neutered,49,Faeces,Faeces,FRE,Remission,Post_treatment,2,faeces,True,True,30644
+29,TGGTGGTATCCGTCTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Greyhound,Nyx,3,2019-03-10,1,1,Yes,Female,Spayed,48,Faeces,Faeces,FMT,Active,Pre_treatment,2,faeces,True,True,31134
+30,TGGTGGTACCTAATCC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Greyhound,Nyx,3,2019-04-08,2,2,Yes,Female,Spayed,48,Faeces,Faeces,FMT,Active,nan,2,faeces,True,True,28676
+31,TGGTGGTAGACAGTGC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Greyhound,Nyx,3,2019-05-05,3,3,Yes,Female,Spayed,48,Faeces,Faeces,FMT,Active,nan,2,faeces,True,True,29152
+32,AGCACCTCATGCCTAA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Greyhound,Nyx,3,2019-06-17,4,4,Yes,Female,Spayed,48,Faeces,Faeces,FMT,Remission,Post_treatment,2,faeces,True,True,33736
+47,AGCACCTCACGCTCGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Rhodesian Ridgeback X,Patrick,11,2020-08-12,5,5,Yes,Male,Neutered,75,Faeces,Faeces,IRE,Active,nan,2,faeces,True,True,28372
+48,AGCACCTCAGTCACTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Rhodesian Ridgeback X,Patrick,11,2020-09-15,6,6,Yes,Male,Neutered,75,Faeces,Faeces,IRE,Remission,Post_treatment,2,faeces,True,True,37834
+49,AGCACCTCATCCTGTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Quentin,,2020-02-05,,,Yes,Male,Neutered,60,Faeces_Donor Patrick v2,Faeces_Donor,Donor,nan,nan,2,donor,False,True,42721
+50,AGCACCTCCGCATACA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Quentin,,2019-05-05,,,Yes,Male,Neutered,60,Faeces_Donor Nyx v3,Faeces_Donor,Donor,nan,nan,2,donor,False,True,39763
+6-NB,AGCACCTCCTGGCATA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Groodle,Frankie,24,2020-11-16,2,2,No,Female,Spayed,26,Faeces,Faeces,FRE,Remission,Post_treatment,2,faeces,False,True,27277
+83-NB,AGCACCTCGATAGACA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Greyhound,Floyd,23,2020-11-16,2,2,No,Male,Neutered,76,Faeces,Faeces,FRE,Remission,Post_treatment,2,faeces,False,True,31176
+92,CCGAAGTATAAGGCGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Kelpie Cross,Abby,18,2020-05-06,1,1,Yes,Female,Entire,19,Cytology Brush,Cytology_Brush,FRE,Active,Pre_treatment,3,tissue,False,True,46280
+93,CCGAAGTACGTACTAG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Arlo,8,2019-08-26,1,1,Yes,Male,Entire,72,Cytology Brush,Cytology_Brush,FMT,Active,Pre_treatment,3,tissue,False,True,50448
+95,CCGAAGTAAGGCAGAA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Staffordshire Bullterrier,Aston,10,2019-09-16,1,1,Yes,Male,Neutered,12,Cytology Brush,Cytology_Brush,FMT,Active,Pre_treatment,3,tissue,False,True,52670
+101,CCGAAGTATCCTGAGC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Brooklyn,2,2019-03-05,1,1,Yes,Male,Neutered,32,Cytology Brush-only content no cyto brush,Cytology_Brush,FRE,Active,Pre_treatment,3,tissue,False,True,19573
+104,CCGAAGTAGGACTCCT,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Brooklyn,2,2019-03-05,1,1,Yes,Male,Neutered,32,Cytology Brush,Cytology_Brush,FRE,Active,Pre_treatment,3,tissue,False,True,42193
+99,CCGAAGTACAGAGAGG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Greyhound,Floyd,23,2020-09-24,1,1,Yes,Male,Neutered,76,Cytology Brush,Cytology_Brush,FRE,Active,Pre_treatment,3,tissue,False,True,41961
+86,CCGAAGTATAGGCATG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Groodle,Frankie,24,2020-10-06,1,1,Yes,Female,Spayed,26,Cytology Brush,Cytology_Brush,FRE,Active,Pre_treatment,3,tissue,False,True,87271
+87,CCGAAGTACTCTCTAC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Hamish,19,2020-06-16,1,1,Yes,Male,Neutered,77,Cytology Brush,Cytology_Brush,IRE,Active,Pre_treatment,3,tissue,False,True,54562
+91,CCGAAGTAGCTACGCT,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Airedale Terrrier,Jethro,17,2020-04-28,1,1,Yes,Male,Neutered,20,Cytology Brush,Cytology_Brush,FRE,Active,Pre_treatment,3,tissue,False,True,47498
+94,CCGAAGTACGAGGCTG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Finnish Lapphund,Humphrey,20,2020-07-08,1,1,Yes,Male,Neutered,20,Cytology Brush,Cytology_Brush,FRE,Active,Pre_treatment,3,tissue,False,True,15696
+100,CCGAAGTAAAGAGGCA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,American Bulldog,Kayah,12,2019-11-11,1,1,Yes,Female,Spayed,127,Cytology Brush,Cytology_Brush,FRE,Active,Pre_treatment,3,tissue,False,True,54996
+97,CCGAAGTAGTAGAGGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Cavalier King Charles Spaniel,Milda,13,2019-12-16,1,1,Yes,Female,Spayed,50,Cytology Brush,Cytology_Brush,FMT,Active,Pre_treatment,3,tissue,False,True,27313
+85,GCGAGTAATAAGGCGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Nadja,9,2019-08-29,1,1,Yes,Female,Spayed,71,Cytology Brush,Cytology_Brush,FRE,Active,Pre_treatment,3,tissue,False,True,46109
+98,GCGAGTAACGTACTAG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Tibetan Mastiff,Nanook,22,2020-08-12,1,1,Yes,Male,Neutered,49,Cytology Brush,Cytology_Brush,FRE,Active,Pre_treatment,3,tissue,False,True,29559
+90,GCGAGTAAAGGCAGAA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Greyhound,Nyx,3,2019-03-10,1,1,Yes,Female,Spayed,48,Cytology Brush,Cytology_Brush,FMT,Active,Pre_treatment,3,tissue,False,True,11830
+89,GCGAGTAATCCTGAGC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Ollie,7,2019-07-25,1,1,Yes,Male,Neutered,33,Cytology Brush,Cytology_Brush,FRE,Active,Pre_treatment,3,tissue,False,True,57406
+96,GCGAGTAAGGACTCCT,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Rhodesian Ridgeback X,Patrick,11,2019-11-04,1,1,Yes,Male,Neutered,75,Cytology Brush,Cytology_Brush,IRE,Active,Pre_treatment,3,tissue,False,True,31673
+103,GCGAGTAATAGGCATG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Bearded Collie,Darcy P,21,2020-08-11,1,1,Yes,Male,Neutered,15,Cytology Brush,Cytology_Brush,FRE,Active,Pre_treatment,3,tissue,False,True,90128
+88,GCGAGTAACTCTCTAC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Australian Terrier,Rafferty,6,2019-06-12,1,1,Yes,Male,Neutered,134,Cytology Brush,Cytology_Brush,FMT,Active,Pre_treatment,3,tissue,False,True,23423
+102,GCGAGTAACAGAGAGG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Golden Retriever,Maple,16,2020-04-27,1,1,Yes,Female,Spayed,13,Cytology Brush,Cytology_Brush,FRE,Active,Pre_treatment,3,tissue,False,True,30757
+92-NB,GCGAGTAAGCTACGCT,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Kelpie Cross,Abby,18,2020-05-06,1,1,No,Female,Entire,19,Cytology Brush,Cytology_Brush,FRE,Active,Pre_treatment,3,tissue,False,True,35026
+95-NB,GCGAGTAACGAGGCTG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Staffordshire Bullterrier,Aston,10,2019-09-16,1,1,No,Male,Neutered,12,Cytology Brush,Cytology_Brush,FMT,Active,Pre_treatment,3,tissue,False,True,36042
+101-NB,GCGAGTAAAAGAGGCA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Brooklyn,2,2019-03-05,1,1,No,Male,Neutered,32,Cytology Brush-only content no cyto brush,Cytology_Brush,FRE,Active,Pre_treatment,3,tissue,False,True,3418
+104-NB,GCGAGTAAGTAGAGGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Brooklyn,2,2019-03-05,1,1,No,Male,Neutered,32,Cytology Brush,Cytology_Brush,FRE,Active,Pre_treatment,3,tissue,False,True,21704
+108,TAGATCGCATGCCTAA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Kelpie Cross,Abby,18,2020-05-06,1,1,Yes,Female,Entire,19,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,8656
+105,TAGATCGCACGCTCGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Arlo,8,2019-08-26,1,1,Yes,Male,Entire,72,Duodenum Biopsy,Duodenum_Biopsy,FMT,Active,Pre_treatment,4,tissue,False,True,14537
+124,TAGATCGCAGTCACTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Staffordshire Bullterrier,Aston,10,2019-09-16,1,1,Yes,Male,Neutered,12,Duodenum Biopsy,Duodenum_Biopsy,FMT,Active,Pre_treatment,4,tissue,False,True,19314
+126,TAGATCGCATCCTGTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Athena,1,2019-02-06,1,1,Yes,Female,Spayed,33,Ileum Biopsy,Ileum_Biopsy,IRE,Active,Pre_treatment,4,tissue,False,True,23312
+120,TAGATCGCCGCATACA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Brooklyn,2,2019-03-05,1,1,Yes,Male,Neutered,32,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,18972
+117,TAGATCGCCTGGCATA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Greyhound,Floyd,23,2020-09-24,1,1,Yes,Male,Neutered,76,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,17402
+114,TAGATCGCGATAGACA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Groodle,Frankie,24,2020-10-06,1,1,Yes,Female,Spayed,26,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,23165
+112,TAGATCGCGCTAACGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Hamish,19,2020-06-16,1,1,Yes,Male,Neutered,77,Duodenum Biopsy,Duodenum_Biopsy,IRE,Active,Pre_treatment,4,tissue,False,True,18076
+119,TAGATCGCGTGTTCTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Finnish Lapphund,Humphrey,20,2020-07-08,1,1,Yes,Male,Neutered,20,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,20099
+106,TAGATCGCTCCGTCTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Airedale Terrrier,Jethro,17,2020-04-28,1,1,Yes,Male,Neutered,20,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,21081
+121,TAGATCGCCCTAATCC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,American Bulldog,Kayah,12,2019-11-11,1,1,Yes,Female,Spayed,127,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,12891
+113,TAGATCGCGACAGTGC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Beagle,Lilly,4,2019-03-14,1,1,Yes,Female,Spayed,67,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,24504
+122,TATCCTCTATGCCTAA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Cavalier King Charles Spaniel,Milda,13,2019-12-16,1,1,Yes,Female,Spayed,50,Duodenum Biopsy,Duodenum_Biopsy,FMT,Active,Pre_treatment,4,tissue,False,True,41401
+107,TATCCTCTACGCTCGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Nadja,9,2019-08-29,1,1,Yes,Female,Spayed,71,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,70570
+116,TATCCTCTAGTCACTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Tibetan Mastiff,Nanook,22,2020-08-12,1,1,Yes,Male,Neutered,49,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,13613
+111,TATCCTCTATCCTGTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Greyhound,Nyx,3,2019-03-10,1,1,Yes,Female,Neutered,48,Duodenum Biopsy,Duodenum_Biopsy,FMT,Active,Pre_treatment,4,tissue,False,True,18754
+110,TATCCTCTCGCATACA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Ollie,7,2019-07-25,1,1,Yes,Male,Neutered,33,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,14298
+118,TATCCTCTCTGGCATA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Rhodesian Ridgeback X,Patrick,11,2019-11-04,1,1,Yes,Male,Neutered,75,Duodenum Biopsy,Duodenum_Biopsy,IRE,Active,Pre_treatment,4,tissue,False,True,13582
+109,TATCCTCTGATAGACA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Australian Terrier,Rafferty,6,2019-06-12,1,1,Yes,Male,Neutered,134,Duodenum Biopsy,Duodenum_Biopsy,FMT,Active,Pre_treatment,4,tissue,False,True,9551
+125,TATCCTCTGCTAACGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Japanese Spitz,Shiro,5,2019-03-19,1,1,Yes,Male,Neutered,69,Duodenum Biopsy,Duodenum_Biopsy,FMT,Active,Pre_treatment,4,tissue,False,True,14480
+115,TATCCTCTGTGTTCTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Bearded Collie,Darcy P,21,2020-08-11,1,1,Yes,Male,Neutered,15,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,25225
+123,TATCCTCTTCCGTCTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Golden Retriever,Maple,16,2020-04-27,1,1,Yes,Female,Spayed,13,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,11218
+108-NB,GTAAGGAGATGCCTAA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Kelpie Cross,Abby,18,2020-05-06,1,1,No,Female,Entire,19,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,4402
+105-NB,GTAAGGAGACGCTCGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Arlo,8,2019-08-26,1,1,No,Male,Entire,72,Duodenum Biopsy,Duodenum_Biopsy,FMT,Active,Pre_treatment,4,tissue,False,True,2395
+124-NB,GTAAGGAGAGTCACTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Staffordshire Bullterrier,Aston,10,2019-09-16,1,1,No,Male,Neutered,12,Duodenum Biopsy,Duodenum_Biopsy,FMT,Active,Pre_treatment,4,tissue,False,True,11013
+126-NB,GTAAGGAGATCCTGTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Athena,1,2019-02-06,1,1,No,Female,Spayed,33,Ileum Biopsy,Ileum_Biopsy,IRE,Active,Pre_treatment,4,tissue,False,True,17908
+120-NB,GTAAGGAGCGCATACA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Brooklyn,2,2019-03-05,1,1,No,Male,Neutered,32,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,12697
+117-NB,GTAAGGAGCTGGCATA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Greyhound,Floyd,23,2020-09-24,1,1,No,Male,Neutered,76,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,11984
+114-NB,GTAAGGAGGATAGACA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Groodle,Frankie,24,2020-10-06,1,1,No,Female,Spayed,26,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,13402
+112-NB,GTAAGGAGGCTAACGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Hamish,19,2020-06-16,1,1,No,Male,Neutered,77,Duodenum Biopsy,Duodenum_Biopsy,IRE,Active,Pre_treatment,4,tissue,False,True,15726
+119-NB,GTAAGGAGGTGTTCTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Finnish Lapphund,Humphrey,20,2020-07-08,1,1,No,Male,Neutered,20,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,12519
+106-NB,GTAAGGAGTCCGTCTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Airedale Terrrier,Jethro,17,2020-04-28,1,1,No,Male,Neutered,20,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,6944
+121-NB,GTAAGGAGCCTAATCC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,American Bulldog,Kayah,12,2019-11-11,1,1,No,Female,Spayed,127,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,9035
+113-NB,GTAAGGAGGACAGTGC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Beagle,Lilly,4,2019-03-14,1,1,No,Female,Spayed,67,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,21642
+122-NB,AAGGAGTAGATAGACA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Cavalier King Charles Spaniel,Milda,13,2019-12-16,1,1,No,Female,Spayed,50,Duodenum Biopsy,Duodenum_Biopsy,FMT,Active,Pre_treatment,4,tissue,False,True,39062
+107-NB,AAGGAGTAGCTAACGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,German Sheperd,Nadja,9,2019-08-29,1,1,No,Female,Spayed,71,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,65451
+116-NB,AAGGAGTAGTGTTCTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Tibetan Mastiff,Nanook,22,2020-08-12,1,1,No,Male,Neutered,49,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,9557
+111-NB,AAGGAGTATCCGTCTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Greyhound,Nyx,3,2019-03-10,1,1,No,Female,Neutered,48,Duodenum Biopsy,Duodenum_Biopsy,FMT,Active,Pre_treatment,4,tissue,False,True,10481
+110-NB,AAGGAGTACCTAATCC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Labrador Retriever,Ollie,7,2019-07-25,1,1,No,Male,Neutered,33,Duodenum Biopsy,Duodenum_Biopsy,FRE,Active,Pre_treatment,4,tissue,False,True,24264
+118-NB,AAGGAGTAGACAGTGC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Rhodesian Ridgeback X,Patrick,11,2019-11-04,1,1,No,Male,Neutered,75,Duodenum Biopsy,Duodenum_Biopsy,IRE,Active,Pre_treatment,4,tissue,False,True,15414
+109-NB,TATCCTCTCCTAATCC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Australian Terrier,Rafferty,6,2019-06-12,1,1,No,Male,Neutered,134,Duodenum Biopsy,Duodenum_Biopsy,FMT,Active,Pre_treatment,4,tissue,False,True,6496
+125-NB,TATCCTCTGACAGTGC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,Japanese Spitz,Shiro,5,2019-03-19,1,1,No,Male,Neutered,69,Duodenum Biopsy,Duodenum_Biopsy,FMT,Active,Pre_treatment,4,tissue,False,True,10489
+129-1A,AAGGAGTACGTACTAG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,Solution C6 prokit_Reagent control- negative control for DNA extractions- kitome,Negative_control,nan,nan,nan,1,control,False,False,
+129-1B,CTAAGCCTTAAGGCGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,Solution C6 prokit_Reagent control- negative control for DNA extractions- kitome,Negative_control,nan,nan,nan,1,control,False,False,
+131-1A,AAGGAGTAGGACTCCT,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,ZymoBIOMICS Microbial Community Standard_Positive control for DNA extraction-Powersoil prokit,Positive_control,nan,nan,nan,1,control,False,True,16230
+131-1B,CTAAGCCTTCCTGAGC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,ZymoBIOMICS Microbial Community Standard_Positive control for DNA extraction-Powersoil prokit,Positive_control,nan,nan,nan,1,control,False,True,18305
+134-1A,AAGGAGTATCCTGAGC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,ZymoBIOMICS Microbial Community DNA Standard_Positive control for sequencing (a pre-extracted DNA mix),Positive_control,nan,nan,nan,1,control,False,True,16579
+134-1B,CTAAGCCTAGGCAGAA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,ZymoBIOMICS Microbial Community DNA Standard_Positive control for sequencing (a pre-extracted DNA mix),Positive_control,nan,nan,nan,1,control,False,True,14695
+140-1A,AAGGAGTATAGGCATG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,Positive control A. fisheri,Positive_control,nan,nan,nan,1,control,False,True,27692
+140-1B,CTAAGCCTGGACTCCT,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,Positive control A. fisheri,Positive_control,nan,nan,nan,1,control,False,True,31295
+135-1A,AAGGAGTATAAGGCGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,RNA-DNAase free water_Negative control for sequencing,Negative_control,nan,nan,nan,1,control,False,False,
+135-1B,CTAAGCCTCGTACTAG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,RNA-DNAase free water_Negative control for sequencing,Negative_control,nan,nan,nan,1,control,False,False,
+129-2A,AGCACCTCGCTAACGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,Solution C6 prokit_Reagent control- negative control for DNA extractions- kitome,Negative_control,nan,nan,nan,2,control,False,False,
+129-2B,CAAGGAGCGATAGACA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,Solution C6 prokit_Reagent control- negative control for DNA extractions- kitome,Negative_control,nan,nan,nan,2,control,False,True,1438
+131-2A,AGCACCTCCCTAATCC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,ZymoBIOMICS Microbial Community Standard_Positive control for DNA extraction-Powersoil prokit,Positive_control,nan,nan,nan,2,control,False,True,14155
+131-2B,CAAGGAGCTCCGTCTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,ZymoBIOMICS Microbial Community Standard_Positive control for DNA extraction-Powersoil prokit,Positive_control,nan,nan,nan,2,control,False,True,15556
+134-2A,AGCACCTCTCCGTCTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,ZymoBIOMICS Microbial Community DNA Standard_Positive control for sequencing (a pre-extracted DNA mix),Positive_control,nan,nan,nan,2,control,False,True,15919
+134-2B,CAAGGAGCGTGTTCTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,ZymoBIOMICS Microbial Community DNA Standard_Positive control for sequencing (a pre-extracted DNA mix),Positive_control,nan,nan,nan,2,control,False,True,14911
+140-2A,AGCACCTCGACAGTGC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,Positive control A. fisheri,Positive_control,nan,nan,nan,2,control,False,True,31065
+140-2B,CAAGGAGCCCTAATCC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,Positive control A. fisheri,Positive_control,nan,nan,nan,2,control,False,True,29099
+135-2A,AGCACCTCGTGTTCTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,RNA-DNAase free water_Negative control for sequencing,Negative_control,nan,nan,nan,2,control,False,True,17406
+135-2B,CAAGGAGCGCTAACGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,RNA-DNAase free water_Negative control for sequencing,Negative_control,nan,nan,nan,2,control,False,False,
+128-1,TGGTGGTACGTACTAG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,Solution AE microkit_Reagent control- negative control for DNA extractions- kitome,Negative_control,nan,nan,nan,3,control,False,False,
+128-2,TTCACGCATAAGGCGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,Solution AE microkit_Reagent control- negative control for DNA extractions- kitome,Negative_control,nan,nan,nan,3,control,False,False,
+127-1,TGGTGGTATCCTGAGC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,Brush cyto plus RNA-DNAase free water_Sampling control,Negative_control,nan,nan,nan,3,control,False,False,
+127-2,TTCACGCAAGGCAGAA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,Brush cyto plus RNA-DNAase free water_Sampling control,Negative_control,nan,nan,nan,3,control,False,False,
+134-3A,TGGTGGTACAGAGAGG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,ZymoBIOMICS Microbial Community DNA Standard_Positive control for sequencing (a pre-extracted DNA mix),Positive_control,nan,nan,nan,3,control,False,True,19594
+134-3B,TTCACGCAGGACTCCT,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,ZymoBIOMICS Microbial Community DNA Standard_Positive control for sequencing (a pre-extracted DNA mix),Positive_control,nan,nan,nan,3,control,False,True,23479
+140-3A,TGGTGGTACTCTCTAC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,Positive control A. fisheri,Positive_control,nan,nan,nan,3,control,False,True,32926
+140-3B,TTCACGCATAGGCATG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,Positive control A. fisheri,Positive_control,nan,nan,nan,3,control,False,True,45737
+135-3A,TGGTGGTAAGGCAGAA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,RNA-DNAase free water_Negative control for sequencing,Negative_control,nan,nan,nan,3,control,False,True,4493
+135-3B,TGGTGGTATAAGGCGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,RNA-DNAase free water_Negative control for sequencing,Negative_control,nan,nan,nan,3,control,False,True,3868
+135-3C,TGGTGGTAGGACTCCT,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,RNA-DNAase free water_Negative control for sequencing,Negative_control,nan,nan,nan,3,control,False,True,4314
+135-3D,TTCACGCACGTACTAG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,RNA-DNAase free water_Negative control for sequencing,Negative_control,nan,nan,nan,3,control,False,True,3515
+135-3E,TTCACGCATCCTGAGC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,RNA-DNAase free water_Negative control for sequencing,Negative_control,nan,nan,nan,3,control,False,True,3148
+135-3F,TTCACGCACTCTCTAC,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,RNA-DNAase free water_Negative control for sequencing,Negative_control,nan,nan,nan,3,control,False,True,5475
+133-1,TGGTGGTATAGGCATG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,ZymoBIOMICS Microbial Community Standard_Positive control for DNA extraction-QIAamp microkit,Positive_control,nan,nan,nan,3,control,False,True,15308
+133-2,TTCACGCACAGAGAGG,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,ZymoBIOMICS Microbial Community Standard_Positive control for DNA extraction-QIAamp microkit,Positive_control,nan,nan,nan,3,control,False,True,19968
+130-1,AAGGAGTAACGCTCGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,Solution AE minikit_Reagent control- negative control for DNA extractions- kitome,Negative_control,nan,nan,nan,4,control,False,True,1514
+130-2,CTAAGCCTATGCCTAA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,Solution AE minikit_Reagent control- negative control for DNA extractions- kitome,Negative_control,nan,nan,nan,4,control,False,True,929
+132-1,AAGGAGTACGCATACA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,ZymoBIOMICS Microbial Community Standard_Positive control for DNA extraction-QIAamp minikit,Positive_control,nan,nan,nan,4,control,False,True,22432
+132-2,CTAAGCCTATCCTGTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,ZymoBIOMICS Microbial Community Standard_Positive control for DNA extraction-QIAamp minikit,Positive_control,nan,nan,nan,4,control,False,True,26923
+134-4A,AAGGAGTAATCCTGTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,ZymoBIOMICS Microbial Community DNA Standard_Positive control for sequencing (a pre-extracted DNA mix),Positive_control,nan,nan,nan,4,control,False,True,25562
+134-4B,CTAAGCCTAGTCACTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,ZymoBIOMICS Microbial Community DNA Standard_Positive control for sequencing (a pre-extracted DNA mix),Positive_control,nan,nan,nan,4,control,False,True,23431
+135-4A,AAGGAGTAATGCCTAA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,RNA-DNAase free water_Negative control for sequencing,Negative_control,nan,nan,nan,4,control,False,True,9036
+135-4B,AAGGAGTAAGTCACTA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,RNA-DNAase free water_Negative control for sequencing,Negative_control,nan,nan,nan,4,control,False,True,9424
+135-4C,CTAAGCCTACGCTCGA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,RNA-DNAase free water_Negative control for sequencing,Negative_control,nan,nan,nan,4,control,False,True,8337
+135-4D,CTAAGCCTCTGGCATA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,RNA-DNAase free water_Negative control for sequencing,Negative_control,nan,nan,nan,4,control,False,True,7485
+140-4A,AAGGAGTACTGGCATA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,Positive control A. fisheri,Positive_control,nan,nan,nan,4,control,False,True,29892
+140-4B,CTAAGCCTCGCATACA,GGACTACNVGGGTATCTAAT,GTGYCAGCAGCCGCGGTAA,,,,,,,Yes,,,,Positive control A. fisheri,Positive_control,nan,nan,nan,4,control,False,True,38006
