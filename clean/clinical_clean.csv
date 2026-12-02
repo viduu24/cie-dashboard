@@ -1,6 +1,0 @@
-patient_id,dog,name,breed,age,neutering_status,type_ce,localisation,ccecai_1,ccecai_2,crp_1,crp_2,duration_signs_months,treatment_diet,treatment_fmt,treatment_immunosuppressant,ccecai_change,crp_change
-CE1,1,Athina,German Shepherd,3y,FS,IRE,SI,6,1,2,0,4,Hydrolysed diet,NA,Prednisolone,-5,-2
-CE2,2,Bella,Labrador Retriever,3y,FS,DRE,SI,4,6,7,0,16,Hydrolysed diet,NA,NA,2,-7
-CE3,8,Arlo,German Sheperd,3y,FS,FMT,SI,9,1,2,0,11,Hydrolysed diet,1,NA,-8,-2
-CE5,18,Abby,Kelpie Cross,3y,FS,FRE,SI,10,1,0,0,17,Hydrolysed diet,NA,NA,-9,0
-CE6,19,Milo,Beagle,3y,FS,FRE,SI,5,6,9,0,35,Hydrolysed diet,NA,NA,1,-9
