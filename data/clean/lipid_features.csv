@@ -1,0 +1,331 @@
+feature,is_standard,compound,lipid_class,pct_missing,pct_zero
+AcylCarnitine 12:0,False,AcylCarnitine 12:0,AcylCarnitine,0.0,0.0
+AcylCarnitine 13:0,False,AcylCarnitine 13:0,AcylCarnitine,0.0,0.0
+AcylCarnitine 14:0,False,AcylCarnitine 14:0,AcylCarnitine,0.0,0.0
+AcylCarnitine 14:1,False,AcylCarnitine 14:1,AcylCarnitine,0.0,0.0
+AcylCarnitine 14:2,False,AcylCarnitine 14:2,AcylCarnitine,0.0,0.0
+AcylCarnitine 15:0,False,AcylCarnitine 15:0,AcylCarnitine,0.0,0.0
+AcylCarnitine 16:0,False,AcylCarnitine 16:0,AcylCarnitine,0.0,0.0
+AcylCarnitine 16:1,False,AcylCarnitine 16:1,AcylCarnitine,0.0,0.0
+AcylCarnitine 17:0,False,AcylCarnitine 17:0,AcylCarnitine,0.0,0.0
+AcylCarnitine 18:0,False,AcylCarnitine 18:0,AcylCarnitine,0.0,0.0
+AcylCarnitine 18:1,False,AcylCarnitine 18:1,AcylCarnitine,0.0,0.0
+AcylCarnitine 18:2,False,AcylCarnitine 18:2,AcylCarnitine,0.0,0.0
+CE 16:0,False,CE 16:0,CE,0.0,0.0
+CE 18:0,False,CE 18:0,CE,0.0,0.0
+CE 18:1,False,CE 18:1,CE,0.0,0.0
+CE 18:2,False,CE 18:2,CE,0.0,0.0
+CE 18:3,False,CE 18:3,CE,0.0,0.0
+CE 20:0,False,CE 20:0,CE,0.0,0.0
+CE 20:1,False,CE 20:1,CE,0.0,0.0
+CE 20:2,False,CE 20:2,CE,0.0,0.0
+CE 20:3,False,CE 20:3,CE,0.0,0.0
+CE 20:4,False,CE 20:4,CE,0.0,0.0
+CE 20:5,False,CE 20:5,CE,0.0,0.0
+CE 22:1,False,CE 22:1,CE,0.0,0.0
+CE 22:4,False,CE 22:4,CE,0.0,0.0
+CE 22:5,False,CE 22:5,CE,0.0,0.0
+CE 22:6,False,CE 22:6,CE,0.0,0.0
+Cer(d16:1_16:0),False,Cer(d16:1_16:0),Cer,0.0,0.0
+Cer(d16:1_18:0),False,Cer(d16:1_18:0),Cer,0.0,0.0
+Cer(d16:1_20:0),False,Cer(d16:1_20:0),Cer,0.0,0.0
+Cer(d16:1_22:0),False,Cer(d16:1_22:0),Cer,0.0,0.0
+Cer(d16:1_24:0),False,Cer(d16:1_24:0),Cer,0.0,0.0
+Cer(d17:1_16:0),False,Cer(d17:1_16:0),Cer,0.0,0.0
+Cer(d17:1_20:0),False,Cer(d17:1_20:0),Cer,0.0,0.0
+Cer(d17:1_22:0),False,Cer(d17:1_22:0),Cer,0.0,0.0
+Cer(d17:1_24:0),False,Cer(d17:1_24:0),Cer,0.0,0.0
+Cer(d17:1_24:1),False,Cer(d17:1_24:1),Cer,0.0,0.0
+Cer(d18:1_14:0),False,Cer(d18:1_14:0),Cer,0.0,0.0
+Cer(d18:1_18:0),False,Cer(d18:1_18:0),Cer,0.0,0.0
+Cer(d18:1_20:0),False,Cer(d18:1_20:0),Cer,0.0,0.0
+Cer(d18:1_22:0),False,Cer(d18:1_22:0),Cer,0.0,0.0
+Cer(d18:1_24:0),False,Cer(d18:1_24:0),Cer,0.0,0.0
+Cer(d18:1_24:1),False,Cer(d18:1_24:1),Cer,0.0,0.0
+Cer(d18:1_26:0),False,Cer(d18:1_26:0),Cer,0.0,0.0
+Cer(d18:2_16:0),False,Cer(d18:2_16:0),Cer,0.0,0.0
+Cer(d18:2_18:0),False,Cer(d18:2_18:0),Cer,0.0,0.0
+Cer(d18:2_20:0),False,Cer(d18:2_20:0),Cer,0.0,0.0
+Cer(d18:2_22:0),False,Cer(d18:2_22:0),Cer,0.0,0.0
+Cer(d18:2_24:0),False,Cer(d18:2_24:0),Cer,0.0,0.0
+Cer(d18:2_24:1),False,Cer(d18:2_24:1),Cer,0.0,0.0
+Cer(d19:1_18:0),False,Cer(d19:1_18:0),Cer,0.0,0.0
+Cer(d19:1_22:0),False,Cer(d19:1_22:0),Cer,0.0,0.0
+Cer(d19:1_24:0),False,Cer(d19:1_24:0),Cer,0.0,0.0
+Cer(d19:1_24:1),False,Cer(d19:1_24:1),Cer,0.0,0.0
+Cer(d20:1_18:0),False,Cer(d20:1_18:0),Cer,0.0,0.0
+Cer(d20:1_22:0),False,Cer(d20:1_22:0),Cer,0.0,0.0
+Cer(d20:1_24:0),False,Cer(d20:1_24:0),Cer,0.0,0.0
+Cer(d20:1_24:1),False,Cer(d20:1_24:1),Cer,0.0,0.0
+COH (161),False,COH (161),COH,0.0,0.0
+DG 30:0 -(14:0),False,DG 30:0 -(14:0),DG,0.0,0.0
+DG 32:0 -(16:0),False,DG 32:0 -(16:0),DG,0.0,0.0
+DG 32:1 -(16:1),False,DG 32:1 -(16:1),DG,0.0,0.0
+DG 32:2 -(18:2),False,DG 32:2 -(18:2),DG,0.0,0.0
+DG 34:1 -(18:1),False,DG 34:1 -(18:1),DG,0.0,0.0
+DG 34:2 -(16:1),False,DG 34:2 -(16:1),DG,0.0,0.0
+DG 34:2 -(18:2),False,DG 34:2 -(18:2),DG,0.0,0.0
+DG 36:1 -(18:1),False,DG 36:1 -(18:1),DG,0.0,0.0
+DG 36:2 -(18:1),False,DG 36:2 -(18:1),DG,0.0,0.0
+DG 36:2 -(18:2),False,DG 36:2 -(18:2),DG,0.0,0.0
+DG 36:3 -(18:2),False,DG 36:3 -(18:2),DG,0.0,0.0
+DG 36:4 -(18:2),False,DG 36:4 -(18:2),DG,0.0,0.0
+DG 36:4 -(18:3),False,DG 36:4 -(18:3),DG,0.0,0.0
+DG 36:4 -(20:4),False,DG 36:4 -(20:4),DG,0.0,0.0
+DG 38:4 -(20:3),False,DG 38:4 -(20:3),DG,0.0,0.0
+DG 38:4 -(20:4),False,DG 38:4 -(20:4),DG,0.0,0.0
+DG 38:5 -(20:4),False,DG 38:5 -(20:4),DG,0.0,0.0
+DG 38:5 -(22:5),False,DG 38:5 -(22:5),DG,0.0,0.0
+DG 38:6 -(20:4),False,DG 38:6 -(20:4),DG,0.0,0.0
+DG 38:6 -(22:6),False,DG 38:6 -(22:6),DG,0.0,0.0
+dhCer 16:0,False,dhCer 16:0,dhCer,0.0,0.0
+dhCer 20:0,False,dhCer 20:0,dhCer,0.0,0.0
+dhCer 22:0,False,dhCer 22:0,dhCer,0.0,0.0
+dhCer 24:0,False,dhCer 24:0,dhCer,0.0,0.0
+dhCer 24:1,False,dhCer 24:1,dhCer,0.0,0.0
+GM3(d18:1_16:0),False,GM3(d18:1_16:0),GM3,0.0,0.0
+GM3(d18:1_18:0),False,GM3(d18:1_18:0),GM3,0.0,0.0
+GM3(d18:1_22:0),False,GM3(d18:1_22:0),GM3,0.0,0.0
+Hex1Cer(d18:1_16:0),False,Hex1Cer(d18:1_16:0),Hex1Cer,0.0,0.0
+Hex1Cer(d18:1_18:0),False,Hex1Cer(d18:1_18:0),Hex1Cer,0.0,0.0
+Hex1Cer(d18:1_20:0),False,Hex1Cer(d18:1_20:0),Hex1Cer,0.0,0.0
+Hex1Cer(d18:1_22:0),False,Hex1Cer(d18:1_22:0),Hex1Cer,0.0,0.0
+Hex1Cer(d18:1_24:0),False,Hex1Cer(d18:1_24:0),Hex1Cer,0.0,0.0
+Hex1Cer(d18:1_24:1),False,Hex1Cer(d18:1_24:1),Hex1Cer,0.0,0.0
+Hex2Cer(d18:1_16:0),False,Hex2Cer(d18:1_16:0),Hex2Cer,0.0,0.0
+Hex2Cer(d18:1_18:0),False,Hex2Cer(d18:1_18:0),Hex2Cer,0.0,0.0
+Hex2Cer(d18:1_20:0),False,Hex2Cer(d18:1_20:0),Hex2Cer,0.0,0.0
+Hex2Cer(d18:1_22:0),False,Hex2Cer(d18:1_22:0),Hex2Cer,0.0,0.0
+Hex2Cer(d18:1_24:0),False,Hex2Cer(d18:1_24:0),Hex2Cer,0.0,0.0
+Hex2Cer(d18:1_24:1),False,Hex2Cer(d18:1_24:1),Hex2Cer,0.0,0.0
+Hex3Cer(d18:1_16:0),False,Hex3Cer(d18:1_16:0),Hex3Cer,0.0,0.0
+Hex3Cer(d18:1_18:0),False,Hex3Cer(d18:1_18:0),Hex3Cer,0.0,0.0
+Hex3Cer(d18:1_24:0),False,Hex3Cer(d18:1_24:0),Hex3Cer,0.0,0.0
+LPC 14:0,False,LPC 14:0,LPC,0.0,0.0
+LPC 15:0,False,LPC 15:0,LPC,0.0,0.0
+LPC 16:0,False,LPC 16:0,LPC,0.0,0.0
+LPC 16:1,False,LPC 16:1,LPC,0.0,0.0
+LPC 17:0,False,LPC 17:0,LPC,0.0,0.0
+LPC 18:0,False,LPC 18:0,LPC,0.0,0.0
+LPC 18:1,False,LPC 18:1,LPC,0.0,0.0
+LPC 18:2,False,LPC 18:2,LPC,0.0,0.0
+LPC 18:3,False,LPC 18:3,LPC,0.0,0.0
+LPC 18:3(104),False,LPC 18:3(104),LPC,0.0,0.0
+LPC 19:0,False,LPC 19:0,LPC,0.0,0.0
+LPC 20:0,False,LPC 20:0,LPC,0.0,0.0
+LPC 20:3,False,LPC 20:3,LPC,0.0,0.0
+LPC 20:4,False,LPC 20:4,LPC,0.0,0.0
+LPC 22:0,False,LPC 22:0,LPC,0.0,0.0
+LPC 22:4,False,LPC 22:4,LPC,0.0,0.0
+LPC 22:5(104),False,LPC 22:5(104),LPC,0.0,0.0
+LPC 22:5,False,LPC 22:5,LPC,0.0,0.0
+LPC 22:6,False,LPC 22:6,LPC,0.0,0.0
+LPC 24:0,False,LPC 24:0,LPC,0.0,0.0
+LPC(O-16:0),False,LPC(O-16:0),LPC,0.0,0.0
+LPC(O-18:0),False,LPC(O-18:0),LPC,0.0,0.0
+LPC(O-18:1),False,LPC(O-18:1),LPC,0.0,0.0
+LPC(O-20:0),False,LPC(O-20:0),LPC,0.0,0.0
+LPC(O-20:1),False,LPC(O-20:1),LPC,0.0,0.0
+LPC(O-22:0),False,LPC(O-22:0),LPC,0.0,0.0
+LPC(O-22:1),False,LPC(O-22:1),LPC,0.0,0.0
+LPC(P-16:0),False,LPC(P-16:0),LPC,0.0,0.0
+LPC(P-18:0),False,LPC(P-18:0),LPC,0.0,0.0
+LPC(P-20:0),False,LPC(P-20:0),LPC,0.0,0.0
+LPE 16:0,False,LPE 16:0,LPE,0.0,0.0
+LPE 17:0,False,LPE 17:0,LPE,0.0,0.0
+LPE 18:0,False,LPE 18:0,LPE,0.0,0.0
+LPE 18:1,False,LPE 18:1,LPE,0.0,0.0
+LPE 22:6,False,LPE 22:6,LPE,0.0,0.0
+LPE(P-16:0),False,LPE(P-16:0),LPE,0.0,0.0
+LPE(P-18:0),False,LPE(P-18:0),LPE,0.0,0.0
+LPE(P-18:1),False,LPE(P-18:1),LPE,0.0,0.0
+LPE(P-20:0),False,LPE(P-20:0),LPE,0.0,0.0
+oxCE 18:2 +2O NH4,False,oxCE 18:2 +2O NH4,oxCE,0.0,0.0
+oxCE 18:2 +O NH4,False,oxCE 18:2 +O NH4,oxCE,0.0,0.0
+PC 28:0,False,PC 28:0,PC,0.0,0.0
+PC 30:0,False,PC 30:0,PC,0.0,0.0
+PC 31:1,False,PC 31:1,PC,0.0,0.0
+PC 32:1,False,PC 32:1,PC,0.0,0.0
+PC 32:2,False,PC 32:2,PC,0.0,0.0
+PC 33:0,False,PC 33:0,PC,0.0,0.0
+PC 34:0,False,PC 34:0,PC,0.0,0.0
+PC 34:1,False,PC 34:1,PC,0.0,0.0
+PC 34:2,False,PC 34:2,PC,0.0,0.0
+PC 34:3,False,PC 34:3,PC,0.0,0.0
+PC 35:2,False,PC 35:2,PC,0.0,0.0
+PC 35:3,False,PC 35:3,PC,0.0,0.0
+PC 36:0,False,PC 36:0,PC,0.0,0.0
+PC 36:1,False,PC 36:1,PC,0.0,0.0
+PC 36:2,False,PC 36:2,PC,0.0,0.0
+PC 36:3,False,PC 36:3,PC,0.0,0.0
+PC 36:4,False,PC 36:4,PC,0.0,0.0
+PC 36:4 [2],False,PC 36:4 [2],PC,0.0,0.0
+PC 37:4,False,PC 37:4,PC,0.0,0.0
+PC 38:2,False,PC 38:2,PC,0.0,0.0
+PC 38:3,False,PC 38:3,PC,0.0,0.0
+PC 38:4,False,PC 38:4,PC,0.0,0.0
+PC 38:5,False,PC 38:5,PC,0.0,0.0
+PC 38:6,False,PC 38:6,PC,0.0,0.0
+PC 39:5,False,PC 39:5,PC,0.0,0.0
+PC 39:6,False,PC 39:6,PC,0.0,0.0
+PC 40:6,False,PC 40:6,PC,0.0,0.0
+PC 40:7,False,PC 40:7,PC,0.0,0.0
+PC 40:8,False,PC 40:8,PC,0.0,0.0
+PC(O-32:1),False,PC(O-32:1),PC,0.0,0.0
+PC(O-32:2),False,PC(O-32:2),PC,0.0,0.0
+PC(O-34:1),False,PC(O-34:1),PC,0.0,0.0
+PC(O-34:2),False,PC(O-34:2),PC,0.0,0.0
+PC(O-34:4),False,PC(O-34:4),PC,0.0,0.0
+PC(O-36:2),False,PC(O-36:2),PC,0.0,0.0
+PC(O-36:3),False,PC(O-36:3),PC,0.0,0.0
+PC(O-36:4),False,PC(O-36:4),PC,0.0,0.0
+PC(O-36:5),False,PC(O-36:5),PC,0.0,0.0
+PC(O-38:4),False,PC(O-38:4),PC,0.0,0.0
+PC(O-38:5),False,PC(O-38:5),PC,0.0,0.0
+PC(O-40:5),False,PC(O-40:5),PC,0.0,0.0
+PC(O-40:7),False,PC(O-40:7),PC,0.0,0.0
+PC(P-30:0),False,PC(P-30:0),PC,0.0,0.0
+PC(P-32:1),False,PC(P-32:1),PC,0.0,0.0
+PC(P-34:0),False,PC(P-34:0),PC,0.0,0.0
+PC(P-34:1),False,PC(P-34:1),PC,0.0,0.0
+PC(P-34:2),False,PC(P-34:2),PC,0.0,0.0
+PC(P-34:3),False,PC(P-34:3),PC,0.0,0.0
+PC(P-35:2),False,PC(P-35:2),PC,0.0,0.0
+PC(P-36:4),False,PC(P-36:4),PC,0.0,0.0
+PC(P-36:5),False,PC(P-36:5),PC,0.0,0.0
+PC(P-37:4),False,PC(P-37:4),PC,0.0,0.0
+PC(P-38:4),False,PC(P-38:4),PC,0.0,0.0
+PC(P-38:5),False,PC(P-38:5),PC,0.0,0.0
+PC(P-40:4),False,PC(P-40:4),PC,0.0,0.0
+PC(P-40:6),False,PC(P-40:6),PC,0.0,0.0
+PC(P-40:7),False,PC(P-40:7),PC,0.0,0.0
+PE 32:0,False,PE 32:0,PE,0.0,0.0
+PE 32:1,False,PE 32:1,PE,0.0,0.0
+PE 34:1,False,PE 34:1,PE,0.0,0.0
+PE 34:2,False,PE 34:2,PE,0.0,0.0
+PE 34:3,False,PE 34:3,PE,0.0,0.0
+PE 35:1,False,PE 35:1,PE,0.0,0.0
+PE 35:2,False,PE 35:2,PE,0.0,0.0
+PE 36:0,False,PE 36:0,PE,0.0,0.0
+PE 36:2,False,PE 36:2,PE,0.0,0.0
+PE 36:3,False,PE 36:3,PE,0.0,0.0
+PE 36:4,False,PE 36:4,PE,0.0,0.0
+PE 36:5,False,PE 36:5,PE,0.0,0.0
+PE 37:4,False,PE 37:4,PE,0.0,0.0
+PE 38:3,False,PE 38:3,PE,0.0,0.0
+PE 38:5,False,PE 38:5,PE,0.0,0.0
+PE 38:6,False,PE 38:6,PE,0.0,0.0
+PE 40:4,False,PE 40:4,PE,0.0,0.0
+PE 40:5,False,PE 40:5,PE,0.0,0.0
+PE 40:6,False,PE 40:6,PE,0.0,0.0
+PE 40:7,False,PE 40:7,PE,0.0,0.0
+PE(O-34:1),False,PE(O-34:1),PE,0.0,0.0
+PE(O-34:2),False,PE(O-34:2),PE,0.0,0.0
+PE(O-36:4),False,PE(O-36:4),PE,0.0,0.0
+PE(O-38:4),False,PE(O-38:4),PE,0.0,0.0
+PE(O-38:5),False,PE(O-38:5),PE,0.0,0.0
+PE(O-38:6),False,PE(O-38:6),PE,0.0,0.0
+PE(P-16:0_18:1),False,PE(P-16:0_18:1),PE,0.0,0.0
+PE(P-16:0_18:2),False,PE(P-16:0_18:2),PE,0.0,0.0
+PE(P-16:0_18:3),False,PE(P-16:0_18:3),PE,0.0,0.0
+PE(P-16:0_20:3),False,PE(P-16:0_20:3),PE,0.0,0.0
+PE(P-16:0_20:4),False,PE(P-16:0_20:4),PE,0.0,0.0
+PE(P-16:0_20:5),False,PE(P-16:0_20:5),PE,0.0,0.0
+PE(P-16:0_22:5),False,PE(P-16:0_22:5),PE,0.0,0.0
+PE(P-16:0_22:6),False,PE(P-16:0_22:6),PE,0.0,0.0
+PE(P-17:0_20:4),False,PE(P-17:0_20:4),PE,0.0,0.0
+PE(P-18:0_18:1),False,PE(P-18:0_18:1),PE,0.0,0.0
+PE(P-18:0_18:2),False,PE(P-18:0_18:2),PE,0.0,0.0
+PE(P-18:0_20:4),False,PE(P-18:0_20:4),PE,0.0,0.0
+PE(P-18:0_20:5),False,PE(P-18:0_20:5),PE,0.0,0.0
+PE(P-18:0_22:4),False,PE(P-18:0_22:4),PE,0.0,0.0
+PE(P-18:0_22:5),False,PE(P-18:0_22:5),PE,0.0,0.0
+PE(P-18:0_22:6),False,PE(P-18:0_22:6),PE,0.0,0.0
+PE(P-18:1_18:2),False,PE(P-18:1_18:2),PE,0.0,0.0
+PE(P-18:1_20:4),False,PE(P-18:1_20:4),PE,0.0,0.0
+PE(P-19:0_20:4),False,PE(P-19:0_20:4),PE,0.0,0.0
+PE(P-20:0_18:1),False,PE(P-20:0_18:1),PE,0.0,0.0
+PE(P-20:0_18:2),False,PE(P-20:0_18:2),PE,0.0,0.0
+PE(P-20:0_20:4),False,PE(P-20:0_20:4),PE,0.0,0.0
+PG 34:1,False,PG 34:1,PG,0.0,0.0
+PG 34:2,False,PG 34:2,PG,0.0,0.0
+PG 36:1,False,PG 36:1,PG,0.0,0.0
+PG 36:2,False,PG 36:2,PG,0.0,0.0
+PI 36:1,False,PI 36:1,PI,0.0,0.0
+PI 36:2,False,PI 36:2,PI,0.0,0.0
+PI 36:3,False,PI 36:3,PI,0.0,0.0
+PI 36:4,False,PI 36:4,PI,0.0,0.0
+PI 38:3,False,PI 38:3,PI,0.0,0.0
+PI 38:4,False,PI 38:4,PI,0.0,0.0
+PS 36:1,False,PS 36:1,PS,0.0,0.0
+PS 36:2,False,PS 36:2,PS,0.0,0.0
+SM 32:1,False,SM 32:1,SM,0.0,0.0
+SM 33:1,False,SM 33:1,SM,0.0,0.0
+SM 34:0,False,SM 34:0,SM,0.0,0.0
+SM 34:1,False,SM 34:1,SM,0.0,0.0
+SM 34:2,False,SM 34:2,SM,0.0,0.0
+SM 36:2,False,SM 36:2,SM,0.0,0.0
+SM 37:1,False,SM 37:1,SM,0.0,0.0
+SM 38:1,False,SM 38:1,SM,0.0,0.0
+SM 40:2,False,SM 40:2,SM,0.0,0.0
+SM 40:3,False,SM 40:3,SM,0.0,0.0
+SM 41:0,False,SM 41:0,SM,0.0,0.0
+SM 41:1,False,SM 41:1,SM,0.0,0.0
+SM 42:1,False,SM 42:1,SM,0.0,0.0
+SM 42:2,False,SM 42:2,SM,0.0,0.0
+SM 43:1,False,SM 43:1,SM,0.0,0.0
+SM 43:2,False,SM 43:2,SM,0.0,0.0
+SM 44:2,False,SM 44:2,SM,0.0,0.0
+SM 44:3,False,SM 44:3,SM,0.0,0.0
+Sulfatide (d18:1_16:0(OH)) [264],False,Sulfatide (d18:1_16:0(OH)) [264],Sulfatide,0.0,0.0
+Sulfatide (d18:1_16:0) [264],False,Sulfatide (d18:1_16:0) [264],Sulfatide,0.0,0.0
+Sulfatide (d18:1_24:0) [264],False,Sulfatide (d18:1_24:0) [264],Sulfatide,0.0,0.0
+Sulfatide (d18:1_24:1) [264],False,Sulfatide (d18:1_24:1) [264],Sulfatide,0.0,0.0
+TG 14:0_16:0_18:2,False,TG 14:0_16:0_18:2,TG,0.0,0.0
+TG 14:0_16:1_18:1,False,TG 14:0_16:1_18:1,TG,0.0,0.0
+TG 14:0_16:1_18:2,False,TG 14:0_16:1_18:2,TG,0.0,0.0
+TG 14:0_18:0_18:1,False,TG 14:0_18:0_18:1,TG,0.0,0.0
+TG 14:0_18:2_18:2,False,TG 14:0_18:2_18:2,TG,0.0,0.0
+TG 14:1_16:0_18:1,False,TG 14:1_16:0_18:1,TG,0.0,0.0
+TG 14:1_16:1_18:0,False,TG 14:1_16:1_18:0,TG,0.0,0.0
+TG 14:1_18:0_18:2,False,TG 14:1_18:0_18:2,TG,0.0,0.0
+TG 14:1_18:1_18:1,False,TG 14:1_18:1_18:1,TG,0.0,0.0
+TG 15:0_18:1_16:0,False,TG 15:0_18:1_16:0,TG,0.0,0.0
+TG 15:0_18:1_18:1,False,TG 15:0_18:1_18:1,TG,0.0,0.0
+TG 16:0_16:0_16:0,False,TG 16:0_16:0_16:0,TG,0.0,0.0
+TG 16:0_16:0_18:0,False,TG 16:0_16:0_18:0,TG,0.0,0.0
+TG 16:0_16:0_18:1,False,TG 16:0_16:0_18:1,TG,0.0,0.0
+TG 16:0_16:0_18:2,False,TG 16:0_16:0_18:2,TG,0.0,0.0
+TG 16:0_16:1_18:1,False,TG 16:0_16:1_18:1,TG,0.0,0.0
+TG 16:0_18:0_18:1,False,TG 16:0_18:0_18:1,TG,0.0,0.0
+TG 16:0_18:1_18:1,False,TG 16:0_18:1_18:1,TG,0.0,0.0
+TG 16:0_18:1_18:2,False,TG 16:0_18:1_18:2,TG,0.0,0.0
+TG 16:0_18:2_18:2,False,TG 16:0_18:2_18:2,TG,0.0,0.0
+TG 16:1_16:1_16:1,False,TG 16:1_16:1_16:1,TG,0.0,0.0
+TG 16:1_16:1_18:0,False,TG 16:1_16:1_18:0,TG,0.0,0.0
+TG 16:1_16:1_18:1,False,TG 16:1_16:1_18:1,TG,0.0,0.0
+TG 16:1_18:1_18:1,False,TG 16:1_18:1_18:1,TG,0.0,0.0
+TG 16:1_18:1_18:2,False,TG 16:1_18:1_18:2,TG,0.0,0.0
+TG 17:0_16:0_16:1,False,TG 17:0_16:0_16:1,TG,0.0,0.0
+TG 17:0_16:0_18:0,False,TG 17:0_16:0_18:0,TG,0.0,0.0
+TG 17:0_18:1_14:0,False,TG 17:0_18:1_14:0,TG,0.0,0.0
+TG 17:0_18:1_16:0,False,TG 17:0_18:1_16:0,TG,0.0,0.0
+TG 17:0_18:1_16:1,False,TG 17:0_18:1_16:1,TG,0.0,0.0
+TG 17:0_18:1_18:1,False,TG 17:0_18:1_18:1,TG,0.0,0.0
+TG 17:0_18:2_16:0,False,TG 17:0_18:2_16:0,TG,0.0,0.0
+TG 18:0_18:0_18:0,False,TG 18:0_18:0_18:0,TG,0.0,0.0
+TG 18:0_18:0_18:1,False,TG 18:0_18:0_18:1,TG,0.0,0.0
+TG 18:0_18:1_18:1,False,TG 18:0_18:1_18:1,TG,0.0,0.0
+TG 18:0_18:2_18:2,False,TG 18:0_18:2_18:2,TG,0.0,0.0
+TG 18:1_14:0_16:0,False,TG 18:1_14:0_16:0,TG,0.0,0.0
+TG 18:1_18:1_18:1,False,TG 18:1_18:1_18:1,TG,0.0,0.0
+TG 18:1_18:1_18:2,False,TG 18:1_18:1_18:2,TG,0.0,0.0
+TG 18:1_18:1_20:4,False,TG 18:1_18:1_20:4,TG,0.0,0.0
+TG 18:1_18:1_22:6,False,TG 18:1_18:1_22:6,TG,0.0,0.0
+TG 18:1_18:2_18:2,False,TG 18:1_18:2_18:2,TG,0.0,0.0
+TG 18:2_18:2_18:2,False,TG 18:2_18:2_18:2,TG,0.0,0.0
+TG 18:2_18:2_20:4,False,TG 18:2_18:2_20:4,TG,0.0,0.0
+TG(O-50:1),False,TG(O-50:1),TG,0.0,0.0
+TG(O-52:0),False,TG(O-52:0),TG,0.0,0.0
+TG(O-52:2),False,TG(O-52:2),TG,0.0,0.0
+Ubiquinone,False,Ubiquinone,Ubiquinone,0.0,0.0

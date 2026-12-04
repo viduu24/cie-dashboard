@@ -1,0 +1,280 @@
+feature,is_standard,panel,compound,pct_missing,pct_zero
+"*13C5,15N1-Valine",True,,"13C5,15N1-Valine",0.0,0.0
+*13C6-Leucine,True,,13C6-Leucine,0.0,0.0
+*13C6-Sorbitol,True,,13C6-Sorbitol,0.0,0.0
+STD1* Deoxyuridine,False,STD1,Deoxyuridine,0.0,0.0
+"STD1* D-Glucurono-6,3-lactone",False,STD1,"D-Glucurono-6,3-lactone",0.0,0.0
+STD1* D-Maltose,False,STD1,D-Maltose,0.0,0.0
+STD13-SM21* Quercetin,False,STD13-SM21,Quercetin,0.2,0.0
+STD13-SM24* Isobutyrylglycine,False,STD13-SM24,Isobutyrylglycine,0.0,0.0
+STD13-SM27* Cortisone,False,STD13-SM27,Cortisone,0.017,0.0
+STD2* 4-Trimethylammoniobutanoic acid,False,STD2,4-Trimethylammoniobutanoic acid,0.117,0.0
+STD2* Dodecanoic acid,False,STD2,Dodecanoic acid,0.0,0.0
+STD2* L-Homoserine,False,STD2,L-Homoserine,0.0,0.0
+STD2* NAD,False,STD2,NAD,0.2,0.0
+STD3* 2-Ketobutyric acid (MH),False,STD3,2-Ketobutyric acid (MH),0.0,0.0
+STD3* Aminoadipic acid,False,STD3,Aminoadipic acid,0.0,0.0
+STD3* Pyruvic acid (MH),False,STD3,Pyruvic acid (MH),0.0,0.0
+STD4* Galacturonic acid,False,STD4,Galacturonic acid,0.0,0.0
+STD4* Isocitric acid,False,STD4,Isocitric acid,0.0,0.0
+STD6-SM3* 2-Hydroxy-3-methylbutyric acid,False,STD6-SM3,2-Hydroxy-3-methylbutyric acid,0.0,0.0
+STD7-SM23* Cortexolone,False,STD7-SM23,Cortexolone,0.0,0.0
+STD9-SM25* 3-Methylxanthine,False,STD9-SM25,3-Methylxanthine,0.117,0.0
+STD9-SM35* Undecanedioic acid,False,STD9-SM35,Undecanedioic acid,0.0,0.0
+01* 2-Methylcitric acid,False,01,2-Methylcitric acid,0.017,0.0
+01* 4-Hydroxyproline,False,01,4-Hydroxyproline,0.0,0.0
+01* Adenine,False,01,Adenine,0.0,0.0
+01* cis-Aconitic acid,False,01,cis-Aconitic acid,0.0,0.0
+01* Citrulline,False,01,Citrulline,0.0,0.0
+01* Creatinine,False,01,Creatinine,0.05,0.0
+01* Cytidine,False,01,Cytidine,0.0,0.0
+01* D-2-Hydroxyglutaric acid,False,01,D-2-Hydroxyglutaric acid,0.0,0.0
+01* Deoxycytidine,False,01,Deoxycytidine,0.0,0.0
+01* D-Lactic acid,False,01,D-Lactic acid,0.0,0.0
+01* Fumaric acid,False,01,Fumaric acid,0.0,0.0
+01* Gluconic acid,False,01,Gluconic acid,0.0,0.0
+01* Glycerol,False,01,Glycerol,0.0,0.0
+01* Glycine,False,01,Glycine,0.0,0.0
+01* Inosine,False,01,Inosine,0.017,0.0
+01* L-Arginine,False,01,L-Arginine,0.0,0.0
+01* L-Glutamic acid,False,01,L-Glutamic acid,0.0,0.0
+01* L-Glutamine,False,01,L-Glutamine,0.0,0.0
+01* L-Leucine,False,01,L-Leucine,0.0,0.0
+01* L-Lysine,False,01,L-Lysine,0.0,0.0
+01* L-Methionine,False,01,L-Methionine,0.0,0.0
+01* L-Proline,False,01,L-Proline,0.0,0.0
+01* L-Threonine,False,01,L-Threonine,0.0,0.0
+01* L-Valine,False,01,L-Valine,0.0,0.0
+01* Mannitol,False,01,Mannitol,0.017,0.0
+01* Myristic acid,False,01,Myristic acid,0.0,0.0
+01* Nicotinic acid,False,01,Nicotinic acid,0.0,0.0
+01* Orotic acid,False,01,Orotic acid,0.0,0.0
+01* Oxoglutaric acid,False,01,Oxoglutaric acid,0.0,0.0
+01* Phthalic acid,False,01,Phthalic acid,0.0,0.0
+01* Taurine,False,01,Taurine,0.0,0.0
+01* Uridine,False,01,Uridine,0.0,0.0
+02* (R)-lipoic acid,False,02,(R)-lipoic acid,0.033,0.0
+02* 3-Methylhistidine,False,02,3-Methylhistidine,0.033,0.0
+02* 4-Hydroxyphenylpyruvic acid,False,02,4-Hydroxyphenylpyruvic acid,0.25,0.0
+02* Alanylglycine,False,02,Alanylglycine,0.017,0.0
+02* Allantoin,False,02,Allantoin,0.4,0.0
+02* Citric acid,False,02,Citric acid,0.0,0.0
+02* Cysteic acid,False,02,Cysteic acid,0.017,0.0
+02* D-Glucuronic acid,False,02,D-Glucuronic acid,0.0,0.0
+02* Diaminopimelic acid,False,02,Diaminopimelic acid,0.167,0.0
+02* Dodecanoic acid,False,02,Dodecanoic acid,0.0,0.0
+02* FAD,False,02,FAD,0.05,0.0
+02* Gamma-Aminobutyric acid,False,02,Gamma-Aminobutyric acid,0.0,0.0
+02* Guanosine,False,02,Guanosine,0.017,0.0
+02* L-Aspartic acid,False,02,L-Aspartic acid,0.0,0.0
+02* L-Isoleucine,False,02,L-Isoleucine,0.0,0.0
+02* L-Malic acid,False,02,L-Malic acid,0.0,0.0
+02* L-Serine,False,02,L-Serine,0.0,0.0
+02* L-Tyrosine,False,02,L-Tyrosine,0.0,0.0
+02* N-Acetylglutamine,False,02,N-Acetylglutamine,0.0,0.0
+02* N-Acetylhistamine,False,02,N-Acetylhistamine,0.633,0.0
+02* N-Acetylneuraminic acid,False,02,N-Acetylneuraminic acid,0.0,0.0
+02* N-Acetylornithine,False,02,N-Acetylornithine,0.0,0.0
+02* N-Alpha-acetyllysine,False,02,N-Alpha-acetyllysine,0.0,0.0
+02* Ornithine,False,02,Ornithine,0.033,0.0
+02* Orotidine,False,02,Orotidine,0.417,0.0
+02* Oxalic acid,False,02,Oxalic acid,0.0,0.0
+02* Palmitic acid,False,02,Palmitic acid,0.0,0.0
+02* Phytosphingosine,False,02,Phytosphingosine,0.0,0.0
+02* Succinic acid,False,02,Succinic acid,0.0,0.0
+02* Taurocholic acid,False,02,Taurocholic acid,0.0,0.0
+02* Thymine,False,02,Thymine,0.0,0.0
+03* 4-Hydroxycinnamic acid,False,03,4-Hydroxycinnamic acid,0.0,0.0
+03* 5-Hydroxylysine,False,03,5-Hydroxylysine,0.1,0.0
+03* Betaine,False,03,Betaine,0.0,0.0
+03* D-Fructose,False,03,D-Fructose,0.0,0.0
+03* D-Ribose,False,03,D-Ribose,0.0,0.0
+03* L-Alanine,False,03,L-Alanine,0.0,0.0
+03* L-Norleucine,False,03,L-Norleucine,0.0,0.0
+03* Maleic acid,False,03,Maleic acid,0.0,0.0
+03* Ribitol,False,03,Ribitol,0.017,0.0
+03* Sorbitol,False,03,Sorbitol,0.017,0.0
+04* Acetoacetic acid,False,04,Acetoacetic acid,0.0,0.0
+04* Beta-Alanine,False,04,Beta-Alanine,0.0,0.0
+04* Biotin,False,04,Biotin,0.383,0.0
+04* Capric acid,False,04,Capric acid,0.0,0.0
+04* Caproic acid,False,04,Caproic acid,0.0,0.0
+04* Caprylic acid,False,04,Caprylic acid,0.0,0.0
+04* D-Glucose,False,04,D-Glucose,0.0,0.0
+04* Galactonolactone,False,04,Galactonolactone,0.0,0.0
+04* Galacturonic acid,False,04,Galacturonic acid,0.0,0.0
+04* Heptadecanoic acid,False,04,Heptadecanoic acid,0.0,0.0
+04* L-Phenylalanine,False,04,L-Phenylalanine,0.0,0.0
+04* L-Tryptophan,False,04,L-Tryptophan,0.0,0.0
+04* Methylmalonic acid,False,04,Methylmalonic acid,0.0,0.0
+04* Pantothenic acid,False,04,Pantothenic acid,0.0,0.0
+04* Trehalose,False,04,Trehalose,0.0,0.0
+04* Uridine diphosphate-N-acetylglucosamine,False,04,Uridine diphosphate-N-acetylglucosamine,0.567,0.0
+04* Xanthine,False,04,Xanthine,0.0,0.0
+05* Cellobiose,False,05,Cellobiose,0.0,0.0
+05* L-Gulonolactone,False,05,L-Gulonolactone,0.0,0.0
+05* myo-Inositol,False,05,myo-Inositol,0.0,0.0
+05* N-Acetylgalactosamine,False,05,N-Acetylgalactosamine,0.0,0.0
+05* Succinic acid semialdehyde (MH1),False,05,Succinic acid semialdehyde (MH1),0.0,0.0
+05* Succinic acid semialdehyde (MH2),False,05,Succinic acid semialdehyde (MH2),0.0,0.0
+6_ 1.5-Anhydrosorbitol,False,6,1.5-Anhydrosorbitol,0.0,0.0
+6_ 2-Hydroxybutyric acid,False,6,2-Hydroxybutyric acid,0.0,0.0
+6_ 2-Hydroxyethanesulfonate,False,6,2-Hydroxyethanesulfonate,0.0,0.0
+6_ 2-Isopropylmalic acid,False,6,2-Isopropylmalic acid,0.2,0.0
+6_ 3-Hydroxyisovaleric acid,False,6,3-Hydroxyisovaleric acid,0.0,0.0
+6_ 3-Methyl-2-oxovaleric acid,False,6,3-Methyl-2-oxovaleric acid,0.0,0.0
+6_ 5-Aminopentanoic acid,False,6,5-Aminopentanoic acid,0.0,0.0
+6_ 5-Hydroxylysine,False,6,5-Hydroxylysine,0.1,0.0
+6_ 5-Hydroxymethyluracil,False,6,5-Hydroxymethyluracil,0.0,0.0
+6_ Carnosine,False,6,Carnosine,0.05,0.0
+6_ D-Alpha-aminobutyric acid,False,6,D-Alpha-aminobutyric acid,0.0,0.0
+6_ Dihydrouracil,False,6,Dihydrouracil,0.0,0.0
+6_ D-Threitol,False,6,D-Threitol,0.15,0.0
+6_ Ethylmethylacetic acid,False,6,Ethylmethylacetic acid,0.0,0.0
+6_ Galactitol,False,6,Galactitol,0.017,0.0
+6_ Galacturonic acid,False,6,Galacturonic acid,0.0,0.0
+6_ Gluconolactone,False,6,Gluconolactone,0.0,0.0
+6_ Homocitrulline,False,6,Homocitrulline,0.0,0.0
+6_ Hydroxyoctanoic acid,False,6,Hydroxyoctanoic acid,0.0,0.0
+6_ L-Allothreonine,False,6,L-Allothreonine,0.0,0.0
+6_ L-Arabitol,False,6,L-Arabitol,0.017,0.0
+6_ Methionine sulfoxide,False,6,Methionine sulfoxide,0.0,0.0
+6_ N-Acetyl-L-methionine,False,6,N-Acetyl-L-methionine,0.0,0.0
+6_ N-Methyl-D-aspartic acid,False,6,N-Methyl-D-aspartic acid,0.017,0.0
+6_ Oxoglutaric acid,False,6,Oxoglutaric acid,0.0,0.0
+6_ Pipecolic acid,False,6,Pipecolic acid,0.0,0.0
+6_ Raffinose,False,6,Raffinose,0.0,0.0
+6_ Ureidopropionic acid,False,6,Ureidopropionic acid,0.167,0.0
+7_ 2-Ethyl-2-Hydroxybutyric acid,False,7,2-Ethyl-2-Hydroxybutyric acid,0.0,0.0
+7_ 3-(3-Hydroxyphenyl)propanoic acid,False,7,3-(3-Hydroxyphenyl)propanoic acid,0.0,0.0
+7_ 3.4-Dihydroxybenzaldehyde,False,7,3.4-Dihydroxybenzaldehyde,0.0,0.0
+7_ 3-Methyladipic acid,False,7,3-Methyladipic acid,0.0,0.0
+7_ 3-Methylglutaconic acid,False,7,3-Methylglutaconic acid,0.0,0.0
+7_ 4-Ethylphenol,False,7,4-Ethylphenol,0.067,0.0
+7_ 4-Hydroxybenzoic acid,False,7,4-Hydroxybenzoic acid,0.0,0.0
+7_ 5-Methylcytidine,False,7,5-Methylcytidine,0.017,0.0
+7_ 5-Phenylvaleric acid,False,7,5-Phenylvaleric acid,0.0,0.0
+7_ 9-Methyluric acid,False,7,9-Methyluric acid,0.0,0.0
+7_ Azelaic acid,False,7,Azelaic acid,0.0,0.0
+7_ Butyric acid,False,7,Butyric acid,0.0,0.0
+7_ Cholic acid,False,7,Cholic acid,0.0,0.0
+7_ Deoxycholic acid glycine conjugate,False,7,Deoxycholic acid glycine conjugate,0.0,0.0
+7_ Glyceric acid,False,7,Glyceric acid,0.0,0.0
+7_ Glycyrrhetinic acid,False,7,Glycyrrhetinic acid,0.0,0.0
+7_ Isomaltose,False,7,Isomaltose,0.0,0.0
+7_ Maltitol,False,7,Maltitol,0.017,0.0
+7_ myo-Inositol,False,7,myo-Inositol,0.0,0.0
+7_ N-Acetylglutamic acid,False,7,N-Acetylglutamic acid,0.0,0.0
+7_ N-Acetylmannosamine,False,7,N-Acetylmannosamine,0.0,0.0
+7_ Nutriacholic acid,False,7,Nutriacholic acid,0.0,0.0
+7_ p-Hydroxyphenylacetic acid,False,7,p-Hydroxyphenylacetic acid,0.0,0.0
+7_ Pyrrolidonecarboxylic acid/pyroglutamic acid,False,7,Pyrrolidonecarboxylic acid/pyroglutamic acid,0.0,0.0
+7_ Undecanoic acid,False,7,Undecanoic acid,0.0,0.0
+7_ Ursodeoxycholic acid,False,7,Ursodeoxycholic acid,0.0,0.0
+7_ Vaccenic acid,False,7,Vaccenic acid,0.0,0.0
+8_ 12-Hydroxydodecanoic acid,False,8,12-Hydroxydodecanoic acid,0.0,0.0
+8_ 2-Methylbutyrylglycine,False,8,2-Methylbutyrylglycine,0.0,0.0
+8_ 2-Pyrocatechuic acid,False,8,2-Pyrocatechuic acid,0.067,0.0
+8_ 3-Oxocholic acid,False,8,3-Oxocholic acid,0.0,0.0
+8_ Alpha-D-Glucose,False,8,Alpha-D-Glucose,0.0,0.0
+8_ D-Alanine,False,8,D-Alanine,0.0,0.0
+8_ Deoxycholic acid,False,8,Deoxycholic acid,0.0,0.0
+8_ Deoxyguanosine,False,8,Deoxyguanosine,0.0,0.0
+8_ D-Lysine,False,8,D-Lysine,0.0,0.0
+8_ Elaidic acid,False,8,Elaidic acid,0.0,0.0
+8_ Ethylmalonic acid,False,8,Ethylmalonic acid,0.0,0.0
+8_ Indole,False,8,Indole,0.0,0.0
+8_ Indole-3-carboxylic acid,False,8,Indole-3-carboxylic acid,0.0,0.0
+8_ Leucinic acid,False,8,Leucinic acid,0.0,0.0
+8_ Linoleic acid,False,8,Linoleic acid,0.0,0.0
+8_ N-Acetyl-L-alanine,False,8,N-Acetyl-L-alanine,0.0,0.0
+8_ Naringenin,False,8,Naringenin,0.083,0.0
+8_ Pyridoxine,False,8,Pyridoxine,0.0,0.0
+8_ Stearic acid,False,8,Stearic acid,0.0,0.0
+8_ Tauroursodeoxycholic acid,False,8,Tauroursodeoxycholic acid,0.0,0.0
+9_ (S)-3-Hydroxyisobutyric acid,False,9,(S)-3-Hydroxyisobutyric acid,0.0,0.0
+9_ 2.6-Dimethoxybenzoic acid,False,9,2.6-Dimethoxybenzoic acid,0.0,0.0
+9_ 3.4-Dihydroxyhydrocinnamic acid,False,9,3.4-Dihydroxyhydrocinnamic acid,0.0,0.0
+9_ 3-Aminoisobutanoic acid,False,9,3-Aminoisobutanoic acid,0.0,0.0
+9_ D-Aspartic acid,False,9,D-Aspartic acid,0.0,0.0
+9_ Gallic acid,False,9,Gallic acid,0.0,0.0
+9_ Glucose 1-phosphate,False,9,Glucose 1-phosphate,0.35,0.0
+9_ Hexadecanedioic acid,False,9,Hexadecanedioic acid,0.067,0.0
+9_ Hyodeoxycholic acid,False,9,Hyodeoxycholic acid,0.0,0.0
+9_ L-Alloisoleucine,False,9,L-Alloisoleucine,0.0,0.0
+9_ Malic acid,False,9,Malic acid,0.0,0.0
+9_ Malonic acid,False,9,Malonic acid,0.0,0.0
+9_ Oleic acid,False,9,Oleic acid,0.0,0.0
+9_ Pelargonic acid/1-nonaoic acid,False,9,Pelargonic acid/1-nonaoic acid,0.0,0.0
+9_ Pentadecanoic acid,False,9,Pentadecanoic acid,0.0,0.0
+9_ Phenol,False,9,Phenol,0.0,0.0
+9_ Phenyllactic acid,False,9,Phenyllactic acid,0.1,0.0
+9_ p-Hydroxymandelic acid,False,9,p-Hydroxymandelic acid,0.0,0.0
+9_ Sebacic acid,False,9,Sebacic acid,0.0,0.0
+9_ Succinic anhydride,False,9,Succinic anhydride,0.0,0.0
+9_ Syringic acid,False,9,Syringic acid,0.3,0.0
+9_ Threonic acid,False,9,Threonic acid,0.0,0.0
+9_ Trans-Ferulic acid,False,9,Trans-Ferulic acid,0.067,0.0
+10* 3b-Hydroxy-5-cholenoic acid,False,10,3b-Hydroxy-5-cholenoic acid,0.017,0.0
+10* 3-Hydroxybutyric acid,False,10,3-Hydroxybutyric acid,0.0,0.0
+10* Acetylglycine,False,10,Acetylglycine,0.0,0.0
+10* Allocholic acid,False,10,Allocholic acid,0.0,0.0
+10* Alpha-Linolenic acid,False,10,Alpha-Linolenic acid,0.0,0.0
+10* Beta-Leucine,False,10,Beta-Leucine,0.0,0.0
+10* D-Glutamic acid,False,10,D-Glutamic acid,0.0,0.0
+10* D-Phenyllactic acid,False,10,D-Phenyllactic acid,0.05,0.0
+10* Erucic acid,False,10,Erucic acid,0.0,0.0
+10* Glyceraldehyde,False,10,Glyceraldehyde,0.0,0.0
+10* Hydroxyisocaproic acid,False,10,Hydroxyisocaproic acid,0.0,0.0
+10* Isoferulic acid,False,10,Isoferulic acid,0.067,0.0
+10* Itaconic acid,False,10,Itaconic acid,0.0,0.0
+10* Methylsuccinic acid,False,10,Methylsuccinic acid,0.0,0.0
+10* N6-Acetyl-L-lysine,False,10,N6-Acetyl-L-lysine,0.0,0.0
+10* N-Acetyl-L-tyrosine,False,10,N-Acetyl-L-tyrosine,0.017,0.0
+10* scyllo-Inositol,False,10,scyllo-Inositol,0.0,0.0
+11* 2-Hydroxy-2-methylbutyric acid,False,11,2-Hydroxy-2-methylbutyric acid,0.0,0.0
+11* 4-Hydroxyphenyl-2-propionic acid,False,11,4-Hydroxyphenyl-2-propionic acid,0.033,0.0
+11* Dihydroxyacetone,False,11,Dihydroxyacetone,0.0,0.0
+11* Dimethylglycine,False,11,Dimethylglycine,0.0,0.0
+11* Dodecanedioic acid,False,11,Dodecanedioic acid,0.0,0.0
+11* D-Xylitol,False,11,D-Xylitol,0.017,0.0
+11* Erythritol,False,11,Erythritol,0.167,0.0
+11* Hydrocinnamic acid,False,11,Hydrocinnamic acid,0.0,0.0
+11* Lithocholic acid,False,11,Lithocholic acid,0.05,0.0
+11* L-Sorbose,False,11,L-Sorbose,0.0,0.0
+11* N-Acetyl-L-phenylalanine,False,11,N-Acetyl-L-phenylalanine,0.0,0.0
+11* Oleanolic acid,False,11,Oleanolic acid,0.017,0.0
+11* Pimelic acid,False,11,Pimelic acid,0.0,0.0
+11* Propionic acid,False,11,Propionic acid,0.0,0.0
+11* Urocanic acid,False,11,Urocanic acid,0.0,0.0
+12* 2-Octenoic acid,False,12,2-Octenoic acid,0.0,0.0
+12* 3-Methylphenylacetic acid,False,12,3-Methylphenylacetic acid,0.0,0.0
+12* 7a-Hydroxy-3-oxo-5b-cholanoic acid,False,12,7a-Hydroxy-3-oxo-5b-cholanoic acid,0.0,0.0
+12* 7-Methylguanine,False,12,7-Methylguanine,0.0,0.0
+12* Adenosine,False,12,Adenosine,0.15,0.0
+12* Alpha-Hydroxyisobutyric acid,False,12,Alpha-Hydroxyisobutyric acid,0.0,0.0
+12* Alpha-Tocopherol,False,12,Alpha-Tocopherol,0.0,0.0
+12* Beta-N-Acetylglucosamine,False,12,Beta-N-Acetylglucosamine,0.0,0.0
+12* Glycyl-L-leucine,False,12,Glycyl-L-leucine,0.017,0.0
+12* Hypoxanthine,False,12,Hypoxanthine,0.0,0.0
+12* Indoleacetic acid,False,12,Indoleacetic acid,0.2,0.0
+12* Indoxyl sulfate,False,12,Indoxyl sulfate,0.0,0.0
+12* Isovalerylglycine,False,12,Isovalerylglycine,0.0,0.0
+12* L-3-Phenyllactic acid,False,12,L-3-Phenyllactic acid,0.05,0.0
+12* Lactulose,False,12,Lactulose,0.0,0.0
+12* Suberic acid,False,12,Suberic acid,0.0,0.0
+12* Taurodeoxycholic acid,False,12,Taurodeoxycholic acid,0.0,0.0
+12* Valeric Acid,False,12,Valeric Acid,0.0,0.0
+13* 2-Hydroxycaproic acid,False,13,2-Hydroxycaproic acid,0.0,0.0
+13* 3.5-Dihydroxybenzoic acid,False,13,3.5-Dihydroxybenzoic acid,0.0,0.0
+13* Acetylcysteine,False,13,Acetylcysteine,0.0,0.0
+13* Arachidic acid,False,13,Arachidic acid,0.017,0.0
+13* Behenic acid,False,13,Behenic acid,0.067,0.0
+13* Caffeic acid,False,13,Caffeic acid,0.067,0.0
+13* D-Glutamine,False,13,D-Glutamine,0.0,0.0
+13* Glutaric acid,False,13,Glutaric acid,0.0,0.0
+13* Levulinic acid,False,13,Levulinic acid,0.0,0.0
+13* L-Pipecolic acid,False,13,L-Pipecolic acid,0.0,0.0
+13* Maltotriose,False,13,Maltotriose,0.0,0.0
+13* m-Coumaric acid,False,13,m-Coumaric acid,0.0,0.0
+13* Octadecanedioic acid,False,13,Octadecanedioic acid,0.0,0.0
