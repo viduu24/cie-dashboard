@@ -359,15 +359,16 @@ excl_keys = st.sidebar.multiselect(
     help="e.g. D12-V2: 16S and metabolomics dates are 50 days apart")
 min_reads = st.sidebar.number_input("Min 16S reads per sample", 0, 100000, 5000, step=1000)
 st.sidebar.divider()
+st.sidebar.info("New here? The **Read me** tab explains every page.")
 st.sidebar.caption("Stats here are exploratory: dogs are sampled repeatedly, so samples aren't independent. "
                    "Use the paired (per-dog) options where offered.")
 
-tabs = st.tabs(["Overview", "Microbiome", "Metabolome", "Integration", "Data & QC"])
+tabs = st.tabs(["Read me", "Overview", "Microbiome", "Metabolome", "Integration", "Treatment groups", "Data & QC"])
 
 # =============================================================================
 # 1. Overview
 # =============================================================================
-with tabs[0]:
+with tabs[1]:
     st.header("Study overview")
     ov = st.tabs(["Study", "Dog profile"])
     with ov[0]:
@@ -548,7 +549,7 @@ with tabs[0]:
 # =============================================================================
 # 2. Microbiome
 # =============================================================================
-with tabs[1]:
+with tabs[2]:
     st.header("Microbiome (16S)")
     s16 = D["s16"]
     types = list(s16.sample_type.dropna().unique())
@@ -784,7 +785,7 @@ with tabs[1]:
 # =============================================================================
 # 3. Metabolome
 # =============================================================================
-with tabs[2]:
+with tabs[3]:
     st.header("Metabolome")
     kinds = [k for k in ("polar", "lipid") if f"{k}_raw" in D]
     if not kinds:
@@ -907,7 +908,7 @@ with tabs[2]:
 # =============================================================================
 # 4. Integration
 # =============================================================================
-with tabs[3]:
+with tabs[4]:
     st.header("Microbes ↔ metabolites")
     kinds = [k for k in ("polar", "lipid") if f"{k}_raw" in D]
     smap = D["map"]
@@ -922,11 +923,41 @@ with tabs[3]:
         n_gen = c2.slider("Top genera (by mean abundance)", 5, 40, 20)
         met_set = c3.selectbox("Metabolite set", ["Bile acids + SCFAs", "Most variable 30", "Top 30 by stage test"]
                                if kind == "polar" else ["Most variable 30", "Top 30 by stage test"])
+        c4, c5 = st.columns(2)
+        visit_sel = c4.radio(
+            "Visits to include", ["All visits", "First and last only", "First (baseline) only", "Last only"],
+            horizontal=True, key="int_visits",
+            help="First = each dog's earliest visit with both 16S and metabolomics (its baseline); "
+                 "Last = its latest such visit. 'First and last only' keeps dogs with at least two linked visits.")
+        corr_mode = c5.radio(
+            "Correlate using", ["All samples", "Within each dog"], horizontal=True, key="int_mode",
+            help="All samples: every sample counts, so dogs that simply differ from each other can create "
+                 "correlations. Within each dog: each dog's own average is subtracted first, so only changes "
+                 "within a dog over its visits count. Dogs with a single linked sample are left out.")
         X, _, _ = metab_matrix(kind, "Dry weight", 0.5, True)
         meta = D[f"{kind}_meta"]
         link = link[link.sample_key.isin(X.index) & link.id_16s.isin(D["asv"].columns)]
         link = link[link.sample_key.map(meta.type_ce).isin(ce_sel)]
         link = link[link.id_16s.map(D["s16"].read_depth) >= min_reads]
+        link = link.sort_values(["dog", "visit"])
+        if visit_sel != "All visits":
+            firsts = link.groupby("dog").head(1)
+            lasts = link.groupby("dog").tail(1)
+            if visit_sel == "First and last only":
+                multi = link.dog.map(link.dog.value_counts()) >= 2
+                link = link[multi & (link.index.isin(firsts.index) | link.index.isin(lasts.index))]
+            elif visit_sel == "First (baseline) only":
+                link = firsts
+            else:
+                link = lasts
+        single_visit = visit_sel in ("First (baseline) only", "Last only")
+        if single_visit and corr_mode == "Within each dog":
+            st.info("With one visit per dog there are no within-dog changes, so 'All samples' is used. "
+                    "Each sample here is a different dog.")
+        if visit_sel != "All visits":
+            vs = link.groupby("dog").visit.agg(lambda v: "→".join(f"V{int(x)}" for x in v))
+            st.caption(f"{link.dog.nunique()} dogs, {len(link)} samples. Visits used per dog: "
+                       + ", ".join(f"D{int(d)} {v}" for d, v in vs.items()))
         if len(link) < 8:
             st.warning(f"Only {len(link)} linked samples — too few.")
         else:
@@ -940,6 +971,16 @@ with tabs[3]:
             G = clr(gt).loc[gsel].T
             G.index = link.sample_key.values
             Xl = X.loc[link.sample_key]
+            within = corr_mode == "Within each dog" and not single_visit
+            if within:
+                dser = pd.Series(link.dog.astype(int).values, index=link.sample_key.values)
+                keep = (dser.map(dser.value_counts()) >= 2).values
+                dk = dser[keep].values
+                G = G[keep]
+                Xl = Xl[keep]
+                G = G - G.groupby(dk).transform("mean")
+                Xl = Xl - Xl.groupby(dk).transform("mean")
+            n_used = len(G)
             feat = D[f"{kind}_feat"]
             if met_set == "Bile acids + SCFAs":
                 cols = find_compounds(feat.loc[feat.index.intersection(Xl.columns)], PRIMARY_BA + SECONDARY_BA + SCFA)
@@ -960,10 +1001,15 @@ with tabs[3]:
                 R = R.iloc[leaves_list(linkage(R.fillna(0), "average")),
                            leaves_list(linkage(R.T.fillna(0), "average"))]
                 Q = Q.loc[R.index, R.columns]
-            st.caption(f"Spearman correlation across {len(link)} faecal samples with both 16S and "
+            st.caption(f"Spearman correlation across {n_used} faecal samples with both 16S and "
                        f"{'polar' if kind == 'polar' else 'lipid'} data (genera: CLR; metabolites: log2, dry-weight "
-                       f"normalised). • marks FDR < 0.1. Repeated samples per dog inflate significance — "
-                       f"treat as hypothesis-generating.")
+                       f"normalised)"
+                       + {"All visits": "", "First and last only": ", using each dog's first and last visit only",
+                          "First (baseline) only": ", using each dog's first (baseline) visit only",
+                          "Last only": ", using each dog's last visit only"}[visit_sel]
+                       + (", after subtracting each dog's own average (within-dog changes only)" if within else "")
+                       + ". • marks FDR < 0.1. Repeated samples per dog inflate significance — "
+                         "treat as hypothesis-generating.")
             text = np.where(Q.to_numpy() < 0.1, "•", "")
             fig = go.Figure(go.Heatmap(z=R.to_numpy(), x=list(R.columns), y=list(R.index), text=text,
                                        texttemplate="%{text}", colorscale="RdBu_r", zmin=-1, zmax=1,
@@ -981,24 +1027,322 @@ with tabs[3]:
             g_pick = a.selectbox("Genus", list(G.columns), index=list(G.columns).index(gdef))
             m_pick = b.selectbox("Metabolite", list(M.columns),
                                  index=list(M.columns).index(top_pairs[top_pairs.genus == g_pick].metabolite.iat[0]))
-            pr = pd.DataFrame({"genus (CLR)": G[g_pick], "metabolite (log2)": M[m_pick]})
+            gx = "genus (CLR, dog-centred)" if within else "genus (CLR)"
+            my = "metabolite (log2, dog-centred)" if within else "metabolite (log2)"
+            pr = pd.DataFrame({gx: G[g_pick], my: M[m_pick]})
             pr = pr.join(meta[["stage", "dog", "visit", "type_ce"]]).reset_index(names="sample_key")
-            r_, p_ = stats.spearmanr(pr["genus (CLR)"], pr["metabolite (log2)"])
-            fig = px.scatter(pr, x="genus (CLR)", y="metabolite (log2)", color="stage",
-                             color_discrete_map=STAGE_COLORS, hover_data=["sample_key", "type_ce"],
+            pr["dog"] = pr.dog.astype(int)
+            dog_names = D["s16"].dropna(subset=["dog"]).groupby(D["s16"].dog.dropna().astype(int))["name"].first()
+            pr["dog_label"] = [f"D{d} · {dog_names.get(d, '')}" for d in pr.dog]
+            r_, p_ = stats.spearmanr(pr[gx], pr[my])
+            hl = st.selectbox("Highlight a dog on the scatter", ["None"] + sorted(pr.dog_label.unique(),
+                              key=lambda s: int(s.split(" ")[0][1:])), key="int_hl")
+            fig = px.scatter(pr, x=gx, y=my, color="stage", color_discrete_map=STAGE_COLORS,
+                             hover_data=["sample_key", "type_ce"], opacity=0.35 if hl != "None" else 1,
                              title=f"{g_pick} vs {m_pick}: ρ = {r_:.2f} (p = {p_:.1e})")
             fig.update_traces(marker_size=11)
+            if hl != "None":
+                h = pr[pr.dog_label == hl].sort_values("visit")
+                fig.add_trace(go.Scatter(x=h[gx], y=h[my], mode="lines+markers+text", name=hl,
+                                         text="V" + h.visit.astype(int).astype(str), textposition="top center",
+                                         line=dict(color="#333", width=2),
+                                         marker=dict(size=14, symbol=stage_symbols(h.stage),
+                                                     color=[STAGE_COLORS.get(s, "#999") for s in h.stage],
+                                                     line=dict(color="#333", width=1.5))))
             fig.update_layout(height=450)
             st.plotly_chart(fig, width="stretch")
+
+            # ---------------- by individual dog
+            if visit_sel == "All visits":
+                st.subheader("By individual dog")
+                st.caption("Does this pair move together *inside* each dog, or only across dogs? Each bar is one dog's "
+                           "own correlation across its visits (dogs with at least 3 linked samples). If most bars "
+                           "point the same way as the overall ρ, the relationship holds within dogs. With only "
+                           "3–6 visits per dog, a single dog's ρ is very noisy, so look at the overall pattern, "
+                           "not individual bars.")
+                per = []
+                for d, g in pr.groupby("dog"):
+                    if len(g) >= 3 and g[gx].nunique() > 1 and g[my].nunique() > 1:
+                        per.append(dict(dog=g.dog_label.iat[0], group=g.type_ce.iat[0], n=len(g),
+                                        rho=stats.spearmanr(g[gx], g[my])[0]))
+                per = pd.DataFrame(per)
+                a, b = st.columns([3, 2])
+                with a:
+                    if per.empty:
+                        st.info("No dog has 3 or more linked samples with this selection.")
+                    else:
+                        per = per.sort_values("rho")
+                        fig = px.bar(per, x="rho", y="dog", color="group", orientation="h", color_discrete_map=CE_COLORS,
+                                     hover_data={"n": True, "rho": ":.2f"}, range_x=[-1.05, 1.05])
+                        fig.add_vline(0, line_color="#999")
+                        fig.add_vline(r_, line_dash="dot", line_color="#333",
+                                      annotation_text=f"overall ρ = {r_:.2f}", annotation_position="bottom right")
+                        fig.update_layout(height=max(320, 24 * len(per)), yaxis_title="", xaxis_title="ρ within dog",
+                                          legend_title_text="", margin=dict(t=30))
+                        st.plotly_chart(fig, width="stretch")
+                with b:
+                    if not per.empty:
+                        same = (np.sign(per.rho) == np.sign(r_)).mean() if r_ != 0 else np.nan
+                        st.metric("Dogs with a correlation in the same direction as overall", f"{same:.0%}",
+                                  help=f"{len(per)} dogs had at least 3 linked samples.")
+                        st.dataframe(per.sort_values("rho", ascending=False).round(2), hide_index=True,
+                                     width="stretch", height=min(400, 36 * (len(per) + 1)))
+
+                dog_pick = st.selectbox("Follow one dog over its visits", sorted(pr.dog_label.unique(),
+                                        key=lambda s: int(s.split(" ")[0][1:])), key="int_dog")
+                h = pr[pr.dog_label == dog_pick].sort_values("visit")
+                zg = (pr[gx] - pr[gx].mean()) / pr[gx].std(ddof=0)
+                zm = (pr[my] - pr[my].mean()) / pr[my].std(ddof=0)
+                tl = pd.concat([
+                    pd.DataFrame({"visit": h.visit.values, "z": zg[h.index].values, "series": g_pick,
+                                  "stage": h.stage.values}),
+                    pd.DataFrame({"visit": h.visit.values, "z": zm[h.index].values, "series": m_pick,
+                                  "stage": h.stage.values})])
+                fig = px.line(tl, x="visit", y="z", color="series", markers=True,
+                              color_discrete_sequence=["#0072B2", "#E69F00"],
+                              title=f"{dog_pick} ({h.type_ce.iat[0] if len(h) else ''}): {g_pick} and {m_pick} over visits")
+                for tr in fig.data:
+                    tr.marker.symbol = stage_symbols(tl[tl.series == tr.name].sort_values("visit").stage)
+                    tr.marker.size = 12
+                fig.add_hline(0, line_color="#bbb", line_dash="dot")
+                fig.update_layout(height=380, xaxis=dict(dtick=1), yaxis_title="z-score (vs all samples)",
+                                  legend_title_text="")
+                st.plotly_chart(fig, width="stretch")
+                st.caption("Both values are put on the same z-score scale (0 = average sample) so they can share one "
+                           "axis. Lines rising and falling together = they move together in this dog. "
+                           "● Active, ★ Remission.")
+            elif visit_sel == "First and last only":
+                st.subheader("Change from first to last visit, per dog")
+                fl = pr.sort_values("visit").groupby("dog").agg(
+                    label=("dog_label", "first"), group=("type_ce", "first"), first_visit=("visit", "first"),
+                    last_visit=("visit", "last"), last_stage=("stage", "last"),
+                    g_first=(gx, "first"), g_last=(gx, "last"), m_first=(my, "first"), m_last=(my, "last"))
+                fl = fl[fl.first_visit != fl.last_visit]
+                fl["Δ genus"] = fl.g_last - fl.g_first
+                fl["Δ metabolite"] = fl.m_last - fl.m_first
+                if len(fl) < 4:
+                    st.info("Too few dogs with two linked visits.")
+                else:
+                    rd, pd_ = stats.spearmanr(fl["Δ genus"], fl["Δ metabolite"])
+                    fig = px.scatter(fl.reset_index(), x="Δ genus", y="Δ metabolite", color="group",
+                                     symbol="last_stage", color_discrete_map=CE_COLORS,
+                                     symbol_map={"Active": "circle", "Remission": "star"},
+                                     hover_data={"label": True, "first_visit": True, "last_visit": True},
+                                     title=f"Change in {g_pick} vs change in {m_pick}: ρ = {rd:.2f} "
+                                           f"(p = {pd_:.2g}, {len(fl)} dogs)")
+                    fig.add_hline(0, line_color="#bbb", line_dash="dot")
+                    fig.add_vline(0, line_color="#bbb", line_dash="dot")
+                    fig.update_traces(marker_size=13)
+                    fig.update_layout(height=460, legend_title_text="",
+                                      xaxis_title=f"Δ {g_pick} (last − first, CLR)",
+                                      yaxis_title=f"Δ {m_pick} (last − first, log2)")
+                    st.plotly_chart(fig, width="stretch")
+                    st.caption("Each point is one dog: how much the bacterium changed (x) and how much the "
+                               "metabolite changed (y) between its first and last visit. Top-right = both went "
+                               "up; bottom-left = both went down. A positive ρ means dogs whose bacterium rose "
+                               "more also had the metabolite rise more. ★ = in remission at the last visit.")
+                    with st.expander("Per-dog changes (table)"):
+                        st.dataframe(fl[["label", "group", "first_visit", "last_visit", "last_stage",
+                                         "Δ genus", "Δ metabolite"]].round(3), hide_index=True, width="stretch")
+            else:
+                st.caption("Each dog contributes one sample here, so every point in the scatter above is a "
+                           "different dog.")
             with st.expander("Strongest pairs (table)"):
                 st.dataframe(top_pairs.head(40), hide_index=True, width="stretch",
                              column_config={"rho": st.column_config.NumberColumn(format="%.2f"),
                                             "q": st.column_config.NumberColumn(format="%.3f")})
 
 # =============================================================================
-# 5. Data & QC
+# 5. Treatment groups
 # =============================================================================
-with tabs[4]:
+with tabs[5]:
+    st.header("Treatment groups")
+    st.caption("Do dogs on diet (FRE), faecal transplant (FMT) and immunosuppressants (IRE) change in different "
+               "ways? Each dog is compared between its **first** and **last** sampled visit. Groups follow the "
+               "sidebar selection.")
+    groups = [g for g in ["FRE", "FMT", "IRE"] if g in ce_sel]
+    if len(groups) < 2:
+        st.info("Select at least two of FRE, FMT and IRE in the sidebar to compare groups.")
+    else:
+        MEASURES = ["Shannon diversity", "Genus abundance (%)", "Microbiome shift (first vs last)",
+                    "Bile acid ratio (secondary : primary)", "Stool dry matter", "Single metabolite / lipid"]
+        c1, c2, c3 = st.columns([2, 2, 2])
+        measure = c1.selectbox("Measure", MEASURES, key="tg_measure")
+        genus = feature = kind_tg = None
+        if measure == "Genus abundance (%)":
+            gt_all = taxa_table("Genus")[faecal_ids()]
+            gopts = [g for g in HIRANONIS + ["Escherichia-Shigella", "Faecalibacterium", "Fusobacterium"]
+                     if g in gt_all.index]
+            gopts += [g for g in (gt_all / gt_all.sum()).mean(axis=1).sort_values(ascending=False).index
+                      if g not in gopts][:40]
+            genus = c2.selectbox("Genus", gopts, key="tg_genus")
+        elif measure == "Single metabolite / lipid":
+            kinds_tg = [k for k in ("polar", "lipid") if f"{k}_raw" in D]
+            kind_tg = c2.radio("Dataset", kinds_tg, horizontal=True, key="tg_kind",
+                               format_func=lambda k: {"polar": "Polar", "lipid": "Lipids"}[k])
+            Xtg, _, _ = metab_matrix(kind_tg, "Dry weight", 0.5, True)
+            feature = c3.selectbox("Compound", list(Xtg.columns), key="tg_feat")
+
+        dog_names = D["s16"].dropna(subset=["dog"]).groupby(D["s16"].dog.dropna().astype(int))["name"].first()
+        units = {"Shannon diversity": "Shannon", "Genus abundance (%)": "% of reads",
+                 "Bile acid ratio (secondary : primary)": "log2 ratio", "Stool dry matter": "dry / wet",
+                 "Single metabolite / lipid": "log2, dry-weight normalised",
+                 "Microbiome shift (first vs last)": "Bray–Curtis distance"}[measure]
+
+        # ---------- one value per sample
+        s16t = D["s16"]
+        ids = faecal_ids(min_reads, tuple(excl_keys))
+        if measure in ("Shannon diversity", "Genus abundance (%)", "Microbiome shift (first vs last)"):
+            per_s = s16t.loc[ids, ["dog", "visit", "type_ce", "stage", "sample_key"]].copy()
+            per_s["sid"] = ids
+            if measure == "Shannon diversity":
+                per_s["value"] = faecal_shannon().reindex(ids).values
+            elif measure == "Genus abundance (%)":
+                gt_ = taxa_table("Genus")[ids]
+                per_s["value"] = (gt_.loc[genus] / gt_.sum() * 100).values
+            else:
+                per_s["value"] = 0.0
+        elif measure == "Bile acid ratio (secondary : primary)":
+            rr = ba_ratio()
+            if rr is None:
+                per_s = pd.DataFrame(columns=["dog", "visit", "type_ce", "stage", "sample_key", "value"])
+            else:
+                per_s = D["polar_meta"].loc[rr.index, ["dog", "visit", "type_ce", "stage"]].reset_index(names="sample_key")
+                per_s["value"] = rr.values
+        elif measure == "Stool dry matter":
+            wtg = D["weights"]
+            per_s = wtg[["dog", "visit", "type_ce", "stage", "dry_fraction"]].reset_index(names="sample_key")
+            per_s["stage"] = per_s.stage.astype(str).str.replace(".0", "", regex=False).replace(
+                {"0": "Active", "1": "Remission"})
+            per_s = per_s.rename(columns={"dry_fraction": "value"})
+        else:
+            per_s = D[f"{kind_tg}_meta"].loc[Xtg.index, ["dog", "visit", "type_ce", "stage"]].reset_index(
+                names="sample_key")
+            per_s["value"] = Xtg[feature].values
+        per_s = per_s.dropna(subset=["dog", "visit"])
+        per_s = per_s[per_s.type_ce.isin(groups) & ~per_s.sample_key.isin(excl_keys)]
+        if measure != "Microbiome shift (first vs last)":
+            per_s = per_s.dropna(subset=["value"])
+        per_s["dog"] = per_s.dog.astype(int)
+        per_s["visit"] = per_s.visit.astype(int)
+
+        # ---------- first vs last per dog
+        rows = []
+        for d, g in per_s.sort_values("visit").groupby("dog"):
+            if len(g) < 2:
+                continue
+            f, l = g.iloc[0], g.iloc[-1]
+            row = dict(dog=d, label=f"D{d} · {dog_names.get(d, '')}", group=f.type_ce, first_visit=f.visit,
+                       last_visit=l.visit, n_samples=len(g), remission=(g.stage == "Remission").any())
+            if measure == "Microbiome shift (first vs last)":
+                gt_ = taxa_table("Genus")[[f.sid, l.sid]]
+                rel_ = gt_ / gt_.sum()
+                row["change"] = float(pdist(rel_.T.to_numpy(), "braycurtis")[0])
+            else:
+                row.update(first=f.value, last=l.value, change=l.value - f.value)
+            rows.append(row)
+        dd = pd.DataFrame(rows)
+        if dd.empty or dd.group.nunique() < 2:
+            st.warning("Not enough dogs with two or more samples in at least two groups for this measure.")
+        else:
+            is_shift = measure == "Microbiome shift (first vs last)"
+            ylab = f"{'Distance' if is_shift else 'Change (last − first)'} · {units}"
+            gk = [g for g in groups if g in set(dd.group)]
+            # Kruskal–Wallis across groups
+            samples = [dd.loc[dd.group == g, "change"].values for g in gk]
+            kw = stats.kruskal(*samples).pvalue if all(len(x) >= 2 for x in samples) else np.nan
+
+            a, b = st.columns([3, 2])
+            with a:
+                fig = px.box(dd, x="group", y="change", color="group", points="all", color_discrete_map=CE_COLORS,
+                             category_orders={"group": gk}, hover_data={"label": True, "first_visit": True,
+                                                                        "last_visit": True, "change": ":.3f"},
+                             title=("How much each dog's microbiome changed (first vs last visit)" if is_shift
+                                    else f"Change from first to last visit: {genus or feature or measure}"))
+                if not is_shift:
+                    fig.add_hline(0, line_color="#999", line_dash="dot", annotation_text="no change",
+                                  annotation_position="bottom right")
+                fig.update_traces(marker_size=10, selector=dict(type="box"))
+                fig.update_layout(height=430, showlegend=False, yaxis_title=ylab, xaxis_title="")
+                st.plotly_chart(fig, width="stretch")
+            with b:
+                st.metric("Do the groups differ? (Kruskal–Wallis p)", "—" if np.isnan(kw) else f"{kw:.3f}",
+                          help="Tests whether the change differs between groups. Small p (< 0.05) suggests a "
+                               "difference. With only a handful of dogs per group, treat as exploratory.")
+                st.caption("Small p (below 0.05) = the groups changed differently. Large p = no evidence that "
+                           "they differ (which with few dogs is not the same as proof they're the same).")
+            if True:
+                summ = []
+                for g in gk:
+                    x = dd[dd.group == g]
+                    rec = {"Group": g, "Dogs": len(x), "Median change" if not is_shift else "Median distance":
+                           x.change.median(), "Reached remission": f"{x.remission.mean():.0%}"}
+                    if not is_shift:
+                        rec["Median first"] = x["first"].median()
+                        rec["Median last"] = x["last"].median()
+                        rec["Dogs that increased"] = f"{(x.change > 0).mean():.0%}"
+                        nz = x.change[x.change != 0]
+                        rec["Changed within group? (p)"] = (stats.wilcoxon(nz).pvalue if len(nz) >= 3 else np.nan)
+                    summ.append(rec)
+                sm = pd.DataFrame(summ)
+                st.dataframe(sm, hide_index=True, width="stretch",
+                             column_config={c: st.column_config.NumberColumn(format="%.3f")
+                                            for c in sm.columns if sm[c].dtype.kind == "f"})
+                st.caption("'Changed within group? (p)': Wilcoxon signed-rank test of first vs last within that "
+                           "group. Needs at least 3 dogs.")
+
+            if not is_shift:
+                st.subheader("Each dog: first vs last visit")
+                sl = pd.concat([dd.assign(when="First visit", value=dd["first"]),
+                                dd.assign(when="Last visit", value=dd["last"])])
+                fig = px.line(sl, x="when", y="value", color="group", line_group="label", markers=True,
+                              facet_col="group", category_orders={"group": gk}, color_discrete_map=CE_COLORS,
+                              hover_data={"label": True, "value": ":.3f"})
+                fig.for_each_annotation(lambda an: an.update(text=an.text.split("=")[-1]))
+                fig.update_traces(marker_size=9, opacity=0.8)
+                fig.update_layout(height=420, showlegend=False, xaxis_title="", yaxis_title=units)
+                fig.update_xaxes(title="")
+                st.plotly_chart(fig, width="stretch")
+                st.caption("One line per dog. Lines going up = the value increased by the last visit.")
+
+                st.subheader("Group averages across visits")
+                pv = per_s.sort_values("visit").copy()
+                pv["sample_order"] = pv.groupby("dog").cumcount() + 1
+                agg = (pv.groupby(["type_ce", "sample_order"]).value
+                       .agg(median="median", q1=lambda x: x.quantile(.25), q3=lambda x: x.quantile(.75), n="size")
+                       .reset_index())
+                agg = agg[agg.n >= 2]
+                fig = go.Figure()
+                for g in gk:
+                    x = agg[agg.type_ce == g]
+                    col = CE_COLORS.get(g, "#888")
+                    fig.add_trace(go.Scatter(x=list(x.sample_order) + list(x.sample_order[::-1]),
+                                             y=list(x.q3) + list(x.q1[::-1]), fill="toself", fillcolor=col,
+                                             opacity=0.15, line=dict(width=0), showlegend=False, hoverinfo="skip"))
+                    fig.add_trace(go.Scatter(x=x.sample_order, y=x["median"], mode="lines+markers", name=g,
+                                             line=dict(color=col, width=2.5), marker=dict(size=9),
+                                             customdata=x.n, hovertemplate=f"{g}<br>sample %{{x}}<br>median "
+                                                                           f"%{{y:.3f}}<br>n=%{{customdata}} dogs"
+                                                                           f"<extra></extra>"))
+                fig.update_layout(height=400, xaxis=dict(title="Sample number for each dog (1 = first)", dtick=1),
+                                  yaxis_title=units, legend_title_text="")
+                st.plotly_chart(fig, width="stretch")
+                st.caption("Line = group median at each dog's 1st, 2nd, 3rd… sample; shaded band = middle 50% of "
+                           "dogs. Points with fewer than 2 dogs are hidden. Dogs were sampled on different "
+                           "schedules, so 'sample number' is order, not time.")
+
+            with st.expander("Per-dog table"):
+                show = dd.drop(columns=["dog"]).rename(columns={"label": "Dog", "group": "Group"})
+                st.dataframe(show, hide_index=True, width="stretch",
+                             column_config={c: st.column_config.NumberColumn(format="%.3f")
+                                            for c in ("first", "last", "change") if c in show})
+            st.caption("Exploratory: groups are small (often 5–8 dogs) and dogs were not randomised to treatment, "
+                       "so differences can reflect which dogs got which treatment as much as the treatment itself.")
+
+# =============================================================================
+# 6. Data & QC
+# =============================================================================
+with tabs[6]:
     st.header("Data quality")
     s16 = D["s16"].copy()
     st.subheader("16S read depth")
@@ -1062,3 +1406,135 @@ with tabs[4]:
     st.dataframe(D["map"], width="stretch", hide_index=True)
     with st.expander("Validation report (from clean.py)"):
         st.markdown(D["report"] or "_validation_report.md not found_")
+
+# =============================================================================
+# 7. Read me
+# =============================================================================
+with tabs[0]:
+    st.header("Read me")
+    smap_r = D["map"]
+    s16_r = D["s16"]
+    fae_r = s16_r[s16_r.sample_class == "faeces"]
+    n_link = int((smap_r.has_16s & smap_r.has_lipid & smap_r.has_polar).sum()) if "has_lipid" in smap_r else 0
+    st.markdown(f"""
+This dashboard explores a longitudinal study of **dogs with chronic inflammatory enteropathy (CIE)**, followed from
+**active disease** to **remission** under three treatments, combining the **gut microbiome** with the
+**faecal metabolome**.
+
+**In this dataset:** {int(fae_r.dog.nunique())} dogs · {len(fae_r)} faecal 16S samples ·
+{n_link} samples with 16S + lipids + polar metabolites ·
+{D['lipid_raw'].shape[1] if 'lipid_raw' in D else 0} lipids ·
+{D['polar_raw'].shape[1] if 'polar_raw' in D else 0} polar metabolites.
+
+**Study aim:** follow dogs with mild to moderate CIE over time and relate microbiome and metabolome changes to
+treatment response.
+""")
+
+    with st.expander("The data", expanded=True):
+        st.markdown("""
+| Dataset | What it measures | Source file(s) |
+|---|---|---|
+| **16S rRNA sequencing** | Which bacteria are present and in what proportion | ASV table + SILVA taxonomy + 16S metadata |
+| **Lipidomics** | ~330 fats (PC, PE, TG, ceramides…) in faeces, by LC-MS | LC_MS_Lipid / IBDLipidomics Data Matrix |
+| **Polar metabolomics** | ~280 small water-soluble molecules: amino acids, sugars, bile acids, short-chain fatty acids | LC_MS_Polar / LCMS_Polar Data Matrix |
+| **Sample weights** | Wet and dry weight of each faecal sample | *Samples Info* sheet |
+
+**Groups (CE type):** **FRE** = food-responsive (diet change) · **FMT** = faecal microbiota transplant ·
+**IRE** = immunosuppressant-responsive (e.g. prednisolone) · **Donor** = healthy FMT donor stool.
+
+**Stage:** **Active** = clinical disease · **Remission** = clinical signs resolved.
+
+**16S sample types:** faeces (main dataset), duodenal/ileal biopsies and cytology brushes (gut wall), FMT donor
+faeces, and lab **controls** (positive = known bacterial mix; negative = blanks to detect contamination).
+"-NB" samples are the same sample sequenced without the blocking primer.
+
+**Linking:** all datasets are joined on **Dog number + Visit** (shown as e.g. `D8-V2`). Only **faecal** 16S
+samples are linked to the (faecal) metabolomics.
+""")
+
+    with st.expander("How the data were processed"):
+        st.markdown("""
+**Cleaning (`clean.py`)** read every file, fixed Excel-mangled values and date formats, set aside QC rows and
+internal standards, flagged duplicate columns, and built the Dog + Visit sample map. Issues are listed in the
+validation report (Data & QC tab).
+
+**Microbiome**
+- Reads grouped by taxonomy (genus / family / phylum) for all comparisons between samples.
+- **Relative abundance** (% of reads) for composition plots.
+- **Rarefaction** (every sample subsampled to the same number of reads) for diversity, so deeper sequencing
+  doesn't look like higher diversity.
+- **CLR transform** for statistics and correlations: the standard correction for percentage data, where one
+  bacterium going up forces others down.
+- Samples below the sidebar's minimum read count are excluded.
+
+**Metabolomics**
+- Divided by **dry weight** of the faecal sample by default (wet weight × dry/wet ratio), because stool water
+  content varies a lot between dogs. Wet weight and total-signal normalisation are available.
+- **log2** transformed; features missing in more than 50% of samples dropped; remaining gaps filled with half the
+  compound's minimum value.
+""")
+
+    with st.expander("Using the dashboard"):
+        st.markdown("""
+**Sidebar (applies everywhere)**
+- **CE type:** which treatment groups to include.
+- **Exclude Dog+Visit:** drop specific samples (e.g. ones under query).
+- **Min 16S reads per sample:** samples with fewer reads are left out.
+
+**Tabs**
+
+| Tab | Question it answers | Main views |
+|---|---|---|
+| **Overview** | What data do we have? | Key numbers, sampling timeline, sample types, stool dry matter; **Dog profile** for one dog's full story |
+| **Microbiome** | Which bacteria are there, and do they change? | Composition, diversity, ordination (PCoA), key taxa, Active vs Remission volcano, FMT engraftment |
+| **Metabolome** | Which molecules change between Active and Remission? | PCA, volcano, single-compound explorer, bile acids & SCFAs, lipid classes |
+| **Integration** | Which bacteria go with which molecules? | Genus × metabolite correlation heatmap, single pair, per-dog views; choose visits (all / first + last / baseline / last) and all-sample vs within-dog correlation |
+| **Treatment groups** | Do FRE, FMT and IRE dogs change differently? | First → last change per dog, compared across groups |
+| **Data & QC** | Can we trust the data? | Read depth and controls, ASV-ID check, internal standards, missing values, sample map, validation report |
+
+Hover over any point for details; most charts can be zoomed, and the camera icon saves a PNG.
+""")
+
+    with st.expander("Glossary"):
+        st.markdown("""
+| Term | Meaning |
+|---|---|
+| **ASV** | Amplicon sequence variant: one exact bacterial DNA sequence, roughly one strain or species |
+| **Relative abundance** | Share of a sample's reads belonging to a taxon (%) |
+| **Shannon diversity** | How varied a community is (number of types and how evenly they're spread). Higher = more diverse |
+| **Bray–Curtis** | Dissimilarity between two communities, 0 (identical) to 1 (nothing shared). *Similarity* = 1 − Bray–Curtis |
+| **PCoA / PCA** | Squash many dimensions into a 2-D map. Points close together = similar samples. Axis % = share of the differences shown |
+| **CLR** | Centred log-ratio: a transform that makes percentage data suitable for statistics |
+| **log2** | Each +1 means double the amount |
+| **Paired by dog** | Each dog compared with itself (Active vs Remission), rather than treating every sample as independent |
+| **p-value** | How often a result this strong would appear by luck if nothing real were going on. Small = unlikely to be luck |
+| **q-value / FDR** | p-value corrected for testing many things at once. **q < 0.1** = at most ~10% of flagged results expected to be false |
+| **z-score** | How far a sample is from the average of all samples, in standard deviations. Red = above, blue = below |
+| **ρ (rho)** | Spearman rank correlation, −1 to +1: positive = rise together, negative = one rises as the other falls |
+| **Kruskal–Wallis** | Test of whether groups (e.g. FRE / FMT / IRE) differ |
+| **Primary / secondary bile acids** | Primary are made by the dog's liver (cholic, taurocholic); gut bacteria, especially *C. hiranonis* (*Peptoclostridium* in this SILVA version), convert them to secondary (deoxycholic, lithocholic) |
+| **SCFAs** | Short-chain fatty acids (butyrate, propionate…), produced by bacterial fermentation of fibre |
+| **Engraftment** | Whether donor microbes establish in an FMT recipient |
+""")
+
+    with st.expander("Caveats"):
+        st.markdown("""
+- **Exploratory, not confirmatory.** Group sizes are small and dogs were not randomised to treatment.
+- **Repeated sampling.** Most dogs contribute several samples, so samples are not independent; use the paired /
+  within-dog options where offered.
+- **Correlation ≠ causation.** Integration results suggest links to test, not mechanisms.
+- **ASV IDs are not consistent between samples** in the current ASV table (see Data & QC), so all comparisons
+  between samples use genus level or above.
+- **Low-biomass samples** (biopsies, brushes) may be affected by contamination; compare with negative controls.
+- **Normalisation choice matters:** results use dry-weight normalisation unless changed.
+""")
+
+    with st.expander("Open questions on the data"):
+        st.markdown("""
+- How was the ASV table generated (separate denoising runs / trim lengths)?
+- Normalise metabolomics by dry or wet weight?
+- Visits where 16S and metabolomics dates disagree (see validation report)
+- Duplicate `PC 36:4` columns; compounds measured in several panels; `STD…*` polar columns
+- Definition of treatment response (CCECAI change, remission, …), and clinical scores for all dogs
+""")
+    st.caption("Built with Streamlit. Data are unpublished; please do not share outside the research team.")
